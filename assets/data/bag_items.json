@@ -1,0 +1,410 @@
+{
+ "sections": [
+  {
+   "id": "water",
+   "icon": "water_drop",
+   "color": "1E88E5",
+   "title_tr": "Su & Gıda",
+   "title_en": "Water & Food",
+   "title_de": "Wasser & Nahrung",
+   "items": [
+    {
+     "id": "su_1",
+     "label_tr": "3 günlük su (kişi başı günde yaklaşık 3 litre)",
+     "label_en": "3 days of water (about 3 litres per person per day)",
+     "label_de": "Wasser für 3 Tage (ca. 3 Liter pro Person und Tag)",
+     "expires": true
+    },
+    {
+     "id": "su_2",
+     "label_tr": "Su arıtma tabletleri veya filtre",
+     "label_en": "Water purification tablets or filter",
+     "label_de": "Wasserreinigungstabletten oder Filter",
+     "expires": true
+    },
+    {
+     "id": "su_3",
+     "label_tr": "Taşınabilir matara veya su torbası",
+     "label_en": "Portable bottle or water bladder",
+     "label_de": "Trinkflasche oder Wasserbeutel",
+     "expires": false
+    },
+    {
+     "id": "su_4",
+     "label_tr": "Enerji barı veya kuru meyve (3 gün)",
+     "label_en": "Energy bars or dried fruit (3 days)",
+     "label_de": "Energieriegel oder Trockenobst (3 Tage)",
+     "expires": true
+    },
+    {
+     "id": "su_5",
+     "label_tr": "Konserve / uzun raf ömürlü gıda",
+     "label_en": "Canned / long-life food",
+     "label_de": "Konserven / lang haltbare Lebensmittel",
+     "expires": true
+    },
+    {
+     "id": "su_6",
+     "label_tr": "Manuel konserve açacağı",
+     "label_en": "Manual can opener",
+     "label_de": "Manueller Dosenöffner",
+     "expires": false
+    }
+   ]
+  },
+  {
+   "id": "aid",
+   "icon": "medical_services",
+   "color": "E53935",
+   "title_tr": "İlk Yardım",
+   "title_en": "First Aid",
+   "title_de": "Erste Hilfe",
+   "items": [
+    {
+     "id": "aid_1",
+     "label_tr": "İlk yardım çantası (tam donanımlı)",
+     "label_en": "First aid kit (fully stocked)",
+     "label_de": "Erste-Hilfe-Set (vollständig)",
+     "expires": true
+    },
+    {
+     "id": "aid_2",
+     "label_tr": "Reçeteli ilaçlar (en az 7 günlük)",
+     "label_en": "Prescription medicines (at least 7 days)",
+     "label_de": "Verschreibungspflichtige Medikamente (mind. 7 Tage)",
+     "expires": true
+    },
+    {
+     "id": "aid_3",
+     "label_tr": "Turnike (tercihen ticari, standart tip)",
+     "label_en": "Tourniquet (preferably commercial, standard type)",
+     "label_de": "Tourniquet (vorzugsweise handelsüblich)",
+     "expires": false
+    },
+    {
+     "id": "aid_4",
+     "label_tr": "Kan durdurucu (hemostatik) gazlı bez",
+     "label_en": "Hemostatic gauze",
+     "label_de": "Hämostatische Kompressen",
+     "expires": true
+    },
+    {
+     "id": "aid_5",
+     "label_tr": "Ağrı kesici ve ateş düşürücü",
+     "label_en": "Pain relievers and fever reducers",
+     "label_de": "Schmerz- und Fiebermittel",
+     "expires": true
+    },
+    {
+     "id": "aid_6",
+     "label_tr": "Steril serum fizyolojik (yara ve göz yıkama)",
+     "label_en": "Sterile saline (wound and eye rinsing)",
+     "label_de": "Sterile Kochsalzlösung (Wund- und Augenspülung)",
+     "expires": true
+    },
+    {
+     "id": "aid_7",
+     "label_tr": "Bandaj, steril gazlı bez, yara bantları",
+     "label_en": "Bandages, sterile gauze, plasters",
+     "label_de": "Verbände, sterile Kompressen, Pflaster",
+     "expires": true
+    },
+    {
+     "id": "aid_8",
+     "label_tr": "Göz ve kulak damlası (kullanıyorsanız)",
+     "label_en": "Eye and ear drops (if you use them)",
+     "label_de": "Augen- und Ohrentropfen (falls benötigt)",
+     "expires": true
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "icon": "flashlight_on",
+   "color": "FFB300",
+   "title_tr": "Işık & İletişim",
+   "title_en": "Light & Communication",
+   "title_de": "Licht & Kommunikation",
+   "items": [
+    {
+     "id": "light_1",
+     "label_tr": "El feneri + yedek pil",
+     "label_en": "Torch + spare batteries",
+     "label_de": "Taschenlampe + Ersatzbatterien",
+     "expires": true
+    },
+    {
+     "id": "light_2",
+     "label_tr": "Baş feneri (eller serbest)",
+     "label_en": "Headlamp (hands free)",
+     "label_de": "Stirnlampe (freihändig)",
+     "expires": false
+    },
+    {
+     "id": "light_3",
+     "label_tr": "Pilli veya el şarjlı radyo (AM/FM)",
+     "label_en": "Battery or hand-crank radio (AM/FM)",
+     "label_de": "Batterie- oder Kurbelradio (AM/UKW)",
+     "expires": false
+    },
+    {
+     "id": "light_4",
+     "label_tr": "Su geçirmez kutuda kibrit veya çakmak",
+     "label_en": "Matches or lighter in a waterproof case",
+     "label_de": "Streichhölzer oder Feuerzeug in wasserdichter Box",
+     "expires": false
+    },
+    {
+     "id": "light_5",
+     "label_tr": "Düdük",
+     "label_en": "Whistle",
+     "label_de": "Pfeife",
+     "expires": false
+    },
+    {
+     "id": "light_6",
+     "label_tr": "Sinyal aynası",
+     "label_en": "Signal mirror",
+     "label_de": "Signalspiegel",
+     "expires": false
+    },
+    {
+     "id": "light_7",
+     "label_tr": "Powerbank + kablo",
+     "label_en": "Power bank + cable",
+     "label_de": "Powerbank + Kabel",
+     "expires": false
+    }
+   ]
+  },
+  {
+   "id": "shelter",
+   "icon": "home",
+   "color": "43A047",
+   "title_tr": "Barınak & Isınma",
+   "title_en": "Shelter & Warmth",
+   "title_de": "Unterkunft & Wärme",
+   "items": [
+    {
+     "id": "shelter_1",
+     "label_tr": "Termal (acil durum) battaniye",
+     "label_en": "Thermal emergency blanket",
+     "label_de": "Rettungsdecke",
+     "expires": false
+    },
+    {
+     "id": "shelter_2",
+     "label_tr": "Hafif çadır veya tarp",
+     "label_en": "Lightweight tent or tarp",
+     "label_de": "Leichtes Zelt oder Tarp",
+     "expires": false
+    },
+    {
+     "id": "shelter_3",
+     "label_tr": "Uyku tulumu (mevsime uygun)",
+     "label_en": "Sleeping bag (suited to the season)",
+     "label_de": "Schlafsack (jahreszeitgerecht)",
+     "expires": false
+    },
+    {
+     "id": "shelter_4",
+     "label_tr": "Yedek giysi (kat kat, su geçirmez dış katman)",
+     "label_en": "Spare clothes (layers, waterproof outer layer)",
+     "label_de": "Wechselkleidung (Schichten, wasserdichte Außenlage)",
+     "expires": false
+    },
+    {
+     "id": "shelter_5",
+     "label_tr": "Yağmurluk veya pelerin",
+     "label_en": "Rain jacket or poncho",
+     "label_de": "Regenjacke oder Poncho",
+     "expires": false
+    },
+    {
+     "id": "shelter_6",
+     "label_tr": "Çakmak veya ateş başlatıcı takım",
+     "label_en": "Lighter or fire-starter kit",
+     "label_de": "Feuerzeug oder Feuerstarter",
+     "expires": false
+    },
+    {
+     "id": "shelter_7",
+     "label_tr": "Küçük kamp ocağı",
+     "label_en": "Small camping stove",
+     "label_de": "Kleiner Campingkocher",
+     "expires": false
+    }
+   ]
+  },
+  {
+   "id": "tools",
+   "icon": "build",
+   "color": "7E57C2",
+   "title_tr": "Araçlar & Güvenlik",
+   "title_en": "Tools & Safety",
+   "title_de": "Werkzeug & Sicherheit",
+   "items": [
+    {
+     "id": "tool_1",
+     "label_tr": "Çok amaçlı alet veya cep bıçağı",
+     "label_en": "Multi-tool or pocket knife",
+     "label_de": "Multitool oder Taschenmesser",
+     "expires": false
+    },
+    {
+     "id": "tool_2",
+     "label_tr": "Katlanır testere (isteğe bağlı)",
+     "label_en": "Folding saw (optional)",
+     "label_de": "Klappsäge (optional)",
+     "expires": false
+    },
+    {
+     "id": "tool_3",
+     "label_tr": "Dayanıklı ip (en az 15 m)",
+     "label_en": "Strong cord (at least 15 m)",
+     "label_de": "Robuste Schnur (mind. 15 m)",
+     "expires": false
+    },
+    {
+     "id": "tool_4",
+     "label_tr": "Tamir bandı (koli bandı)",
+     "label_en": "Duct tape",
+     "label_de": "Gewebeklebeband",
+     "expires": false
+    },
+    {
+     "id": "tool_5",
+     "label_tr": "Çeşitli boylarda dayanıklı poşetler",
+     "label_en": "Strong bags in various sizes",
+     "label_de": "Stabile Beutel in verschiedenen Größen",
+     "expires": false
+    },
+    {
+     "id": "tool_6",
+     "label_tr": "İşaret bandı veya parlak şerit",
+     "label_en": "Marking tape or bright ribbon",
+     "label_de": "Markierband oder helles Band",
+     "expires": false
+    },
+    {
+     "id": "tool_7",
+     "label_tr": "Kişisel güvenlik alarmı",
+     "label_en": "Personal safety alarm",
+     "label_de": "Persönlicher Alarmgeber",
+     "expires": false
+    },
+    {
+     "id": "tool_8",
+     "label_tr": "Eldiven (iş ve tek kullanımlık)",
+     "label_en": "Gloves (work and disposable)",
+     "label_de": "Handschuhe (Arbeit und Einweg)",
+     "expires": false
+    }
+   ]
+  },
+  {
+   "id": "docs",
+   "icon": "folder",
+   "color": "00ACC1",
+   "title_tr": "Belgeler & Para",
+   "title_en": "Documents & Cash",
+   "title_de": "Dokumente & Bargeld",
+   "items": [
+    {
+     "id": "doc_1",
+     "label_tr": "Kimlik ve pasaport fotokopileri",
+     "label_en": "Copies of ID and passport",
+     "label_de": "Kopien von Ausweis und Reisepass",
+     "expires": false
+    },
+    {
+     "id": "doc_2",
+     "label_tr": "Sağlık sigortası bilgisi ve ilaç listesi",
+     "label_en": "Health insurance details and medication list",
+     "label_de": "Krankenversicherungsdaten und Medikamentenliste",
+     "expires": false
+    },
+    {
+     "id": "doc_3",
+     "label_tr": "Acil iletişim listesi (basılı)",
+     "label_en": "Emergency contact list (printed)",
+     "label_de": "Notfallkontakte (gedruckt)",
+     "expires": false
+    },
+    {
+     "id": "doc_4",
+     "label_tr": "Nakit para (küçük kupürler)",
+     "label_en": "Cash (small notes)",
+     "label_de": "Bargeld (kleine Scheine)",
+     "expires": false
+    },
+    {
+     "id": "doc_5",
+     "label_tr": "Bölge haritası (basılı)",
+     "label_en": "Local area map (printed)",
+     "label_de": "Karte der Umgebung (gedruckt)",
+     "expires": false
+    },
+    {
+     "id": "doc_6",
+     "label_tr": "Aile üyelerinin güncel fotoğrafları",
+     "label_en": "Recent photos of family members",
+     "label_de": "Aktuelle Fotos der Familienmitglieder",
+     "expires": false
+    },
+    {
+     "id": "doc_7",
+     "label_tr": "Tahliye planı ve toplanma noktası notu",
+     "label_en": "Evacuation plan and meeting-point note",
+     "label_de": "Evakuierungsplan und Notiz zum Treffpunkt",
+     "expires": false
+    }
+   ]
+  },
+  {
+   "id": "hygiene",
+   "icon": "clean_hands",
+   "color": "EC407A",
+   "title_tr": "Hijyen & Özel İhtiyaçlar",
+   "title_en": "Hygiene & Special Needs",
+   "title_de": "Hygiene & besondere Bedürfnisse",
+   "items": [
+    {
+     "id": "hyg_1",
+     "label_tr": "Sabun, el dezenfektanı, tuvalet kâğıdı",
+     "label_en": "Soap, hand sanitiser, toilet paper",
+     "label_de": "Seife, Handdesinfektionsmittel, Toilettenpapier",
+     "expires": true
+    },
+    {
+     "id": "hyg_2",
+     "label_tr": "Toz maskesi (FFP2/N95 tipi)",
+     "label_en": "Dust mask (FFP2/N95 type)",
+     "label_de": "Staubmaske (FFP2/N95)",
+     "expires": true
+    },
+    {
+     "id": "hyg_3",
+     "label_tr": "Yedek gözlük veya lens malzemesi (kullanıyorsanız)",
+     "label_en": "Spare glasses or lens supplies (if you use them)",
+     "label_de": "Ersatzbrille oder Linsenzubehör (falls benötigt)",
+     "expires": true
+    },
+    {
+     "id": "hyg_4",
+     "label_tr": "Bebek, yaşlı veya evcil hayvan ihtiyaçları (gerekiyorsa)",
+     "label_en": "Baby, elderly or pet supplies (if needed)",
+     "label_de": "Bedarf für Baby, Senioren oder Haustier (falls nötig)",
+     "expires": true
+    },
+    {
+     "id": "hyg_5",
+     "label_tr": "Kadın hijyen malzemeleri (gerekiyorsa)",
+     "label_en": "Feminine hygiene products (if needed)",
+     "label_de": "Damenhygieneartikel (falls nötig)",
+     "expires": false
+    }
+   ]
+  }
+ ]
+}

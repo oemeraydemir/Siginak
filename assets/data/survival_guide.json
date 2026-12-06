@@ -1,0 +1,141 @@
+{
+  "sections": [
+    {
+      "title_tr": "Su Arıtma",
+      "title_en": "Water Purification",
+      "title_de": "Wasserreinigung",
+      "items": [
+        {
+          "method_tr": "Kaynatma", "method_en": "Boiling", "method_de": "Abkochen",
+          "steps_tr": "Suyu en az 1 dakika (yüksek rakımda 3 dakika) kaynayana kadar ısıtın. İçmeden önce soğumaya bırakın.",
+          "steps_en": "Bring water to rolling boil for at least 1 minute (3 minutes at high altitude). Let cool before drinking.",
+          "steps_de": "Wasser mindestens 1 Minute sprudelnd kochen (3 Minuten in großer Höhe). Vor dem Trinken abkühlen lassen."
+        },
+        {
+          "method_tr": "Bez Filtrasyonu", "method_en": "Cloth Filtration", "method_de": "Tuchfiltration",
+          "steps_tr": "Birkaç kat kumaş/bez kullanın. Suyu parçacıkları gidermek için süzün. Ardından kaynatın veya dezenfekte edin.",
+          "steps_en": "Layer several clothes/pieces of fabric. Pour water through to remove debris. Then boil or disinfect.",
+          "steps_de": "Mehrere Lagen Stoff verwenden. Wasser hindurchgießen um Schmutz zu entfernen. Dann kochen oder desinfizieren."
+        },
+        {
+          "method_tr": "Güneş Damıtıcısı", "method_en": "Solar Still", "method_de": "Solar-Destille",
+          "steps_tr": "Bir çukur kazın, ortasına kap koyun, plastik örtüyle kapatın, ortasına küçük taş koyun. Güneş suyu buharlaştırır, plastiğe yoğunlaşır, kaba damlar.",
+          "steps_en": "Dig a hole, place container in center, cover with plastic, place small stone in center above container. Sun evaporates water, condenses on plastic, drips into container.",
+          "steps_de": "Loch graben, Behälter in die Mitte stellen, mit Plastik abdecken, kleinen Stein in die Mitte legen. Sonne verdampft Wasser, kondensiert auf Plastik, tropft in Behälter."
+        },
+        {
+          "method_tr": "Kimyasal Tablet", "method_en": "Chemical Tablets", "method_de": "Chemische Tabletten",
+          "steps_tr": "Üretici talimatlarına göre klor dioksit veya iyot tableti kullanın. Genellikle 30 dakika bekleme süresi.",
+          "steps_en": "Use chlorine dioxide or iodine tablets following manufacturer instructions. Usually 30 min wait time.",
+          "steps_de": "Chlordioxid- oder Jodtabletten nach Herstelleranweisung verwenden. Normalerweise 30 Minuten Wartezeit."
+        }
+      ]
+    },
+    {
+      "title_tr": "Doğada Su Bulmak",
+      "title_en": "Finding Water in Nature",
+      "title_de": "Wasser in der Natur finden",
+      "items": [
+        {
+          "method_tr": "Hayvan İzlerini Takip Et", "method_en": "Follow Animal Tracks", "method_de": "Tierspuren folgen",
+          "steps_tr": "Kuşlar ve böcekler genellikle su yakınında uçar. Hayvan yolları su kaynaklarına doğru ilerleyebilir.",
+          "steps_en": "Birds and insects often circle near water. Animal paths may converge to water sources.",
+          "steps_de": "Vögel und Insekten kreisen oft in der Nähe von Wasser. Tierpfade können zu Wasserquellen führen."
+        },
+        {
+          "method_tr": "Vadiler ve Alçak Alanlar", "method_en": "Valleys and Low Areas", "method_de": "Täler und Niederungen",
+          "steps_tr": "Su aşağıya akar. Vadilerde, derin yamaçlarda ve uçurum diplerinde arayın.",
+          "steps_en": "Water flows downhill. Search in valleys, ravines, and at the base of cliffs.",
+          "steps_de": "Wasser fließt bergab. In Tälern, Schluchten und am Fuß von Klippen suchen."
+        },
+        {
+          "method_tr": "Bitki Örtüsü", "method_en": "Vegetation", "method_de": "Vegetation",
+          "steps_tr": "Yemyeşil bitki örtüsü, söğütler, kamışlar yeraltı suyuna işaret eder. Yakında kazın.",
+          "steps_en": "Lush green vegetation, willows, reeds indicate groundwater. Dig nearby.",
+          "steps_de": "Üppige grüne Vegetation, Weiden, Schilf deuten auf Grundwasser hin. In der Nähe graben."
+        },
+        {
+          "method_tr": "Çiğ Toplama", "method_en": "Dew Collection", "method_de": "Tausammlung",
+          "steps_tr": "Sabah erken saatlerde emici bezi ayaklara bağla ve çiğle kaplı çimenlikte yürü. Suyu bez çıkartarak al.",
+          "steps_en": "Tie absorbent cloth around ankles and walk through dew-covered grass early morning. Wring out water.",
+          "steps_de": "Absorbierendes Tuch um Knöchel binden und frühmorgens durch taubedecktes Gras gehen. Wasser auswringen."
+        }
+      ]
+    },
+    {
+      "title_tr": "Barınak Yapımı",
+      "title_en": "Shelter Building",
+      "title_de": "Schutzbau",
+      "items": [
+        {
+          "method_tr": "Yaslanma Sığınağı", "method_en": "Lean-to Shelter", "method_de": "Halbdach-Unterkunft",
+          "steps_tr": "Bir ağaca yaslanmış uzun bir dal bulun. Daha küçük dallar, yapraklar ve döküntülerle yalıtım için kapatın.",
+          "steps_en": "Find a long branch leaning against a tree. Cover with smaller branches, leaves, and debris for insulation.",
+          "steps_de": "Langen Ast finden, der gegen einen Baum lehnt. Mit kleineren Ästen, Blättern und Trümmern für Isolierung abdecken."
+        },
+        {
+          "method_tr": "Enkaz Kulübesi", "method_en": "Debris Hut", "method_de": "Schutthütte",
+          "steps_tr": "Dallardan bir çerçeve oluşturun, su geçirmezlik ve sıcaklık için yapraklar/çimen ile kalınca kapatın.",
+          "steps_en": "Create a frame from branches, cover thickly with leaves/grass for waterproofing and warmth.",
+          "steps_de": "Rahmen aus Ästen erstellen, dick mit Blättern/Gras für Wasserdichtigkeit und Wärme abdecken."
+        },
+        {
+          "method_tr": "Konum Seçimi", "method_en": "Location", "method_de": "Standortauswahl",
+          "steps_tr": "Vadilerden (soğuk hava), tepe noktalarından (rüzgar) kaçının. Kaynaklar yakınında düz zemin seçin ama düşen dallar/sel tehlikesinden uzak durun.",
+          "steps_en": "Avoid valleys (cold air), hilltops (wind). Choose flat ground near resources but safe from falling branches/flooding.",
+          "steps_de": "Täler (kalte Luft) und Hügel (Wind) meiden. Ebenes Gelände nahe Ressourcen wählen, aber sicher vor fallenden Ästen/Überschwemmung."
+        }
+      ]
+    },
+    {
+      "title_tr": "Ateş Yakma",
+      "title_en": "Fire Starting",
+      "title_de": "Feuer machen",
+      "items": [
+        {
+          "method_tr": "El Matkabı", "method_en": "Hand Drill", "method_de": "Handbohrer",
+          "steps_tr": "Kuru yumuşak tahta tahta ve sert odun çubuğu kullanın. Çubuğu avuçlar arasında aşağı bastırarak döndürün. İnce tozu parlayıncaya kadar toplayın, kuru ot ekleyin.",
+          "steps_en": "Use a dry softwood board and a hardwood stick. Rotate stick between palms pressing down. Collect fine dust until it glows, add tinder.",
+          "steps_de": "Trockenes Weichholzbrett und Hartholzstab verwenden. Stab zwischen den Handflächen nach unten drücken und drehen. Feinen Staub sammeln bis er glüht, Zunder hinzufügen."
+        },
+        {
+          "method_tr": "Çakmaktaşı ve Çelik", "method_en": "Flint and Steel", "method_de": "Feuerstein und Stahl",
+          "steps_tr": "Kıvılcım oluşturmak için çakmaktaşını çeliğe açıyla vurun. Kömür bezi veya kuru kuru ota düşürün.",
+          "steps_en": "Strike flint against steel at an angle to create sparks onto char cloth or dry tinder.",
+          "steps_de": "Feuerstein in einem Winkel gegen Stahl schlagen um Funken auf Zundertuch oder trockenen Zunder zu erzeugen."
+        },
+        {
+          "method_tr": "Tutuşturucu Malzemeler", "method_en": "Tinder Materials", "method_de": "Zundermaterialien",
+          "steps_tr": "Kuru çimen, huş ağacı kabuğu, çam iğneleri, pamuk toplar, tif. Tutuşturu cebinizde kuru tutun.",
+          "steps_en": "Dry grass, birch bark, pine needles, cotton balls, lint. Keep tinder dry in a pocket.",
+          "steps_de": "Trockenes Gras, Birkenrinde, Kiefernnadeln, Wattebäusche, Fusseln. Zunder trocken in der Tasche aufbewahren."
+        }
+      ]
+    },
+    {
+      "title_tr": "Yardım İçin Sinyal Verme",
+      "title_en": "Signaling for Help",
+      "title_de": "Signale für Hilfe",
+      "items": [
+        {
+          "method_tr": "Sinyal Ateşi", "method_en": "Signal Fire", "method_de": "Signalfeuer",
+          "steps_tr": "Gündüz duman için yeşil yapraklı ateş yakın, gece parlak ateş. Üç ateş üçgen şeklinde uluslararası tehlike sinyalidir.",
+          "steps_en": "Create a fire with green leaves for smoke during day, bright fire at night. Three fires in a triangle is a distress signal.",
+          "steps_de": "Feuer mit grünen Blättern für Rauch tagsüber, helles Feuer nachts. Drei Feuer im Dreieck ist ein internationales Notsignal."
+        },
+        {
+          "method_tr": "Yer Sinyali", "method_en": "Ground Signal", "method_de": "Bodensignal",
+          "steps_tr": "Havadan görülebilecek büyük semboller (SOS) oluşturmak için taş, kütük kullanın veya hendeк kazın.",
+          "steps_en": "Use rocks, logs, or dig trenches to create large symbols (SOS) visible from air.",
+          "steps_de": "Steine, Baumstämme oder Gräben verwenden um große Symbole (SOS) sichtbar aus der Luft zu erstellen."
+        },
+        {
+          "method_tr": "Düdük veya Ayna", "method_en": "Whistle or Mirror", "method_de": "Pfeife oder Spiegel",
+          "steps_tr": "Üç kısa ses/ışık = SOS. Düdük sesi bağırmaktan daha uzağa gider.",
+          "steps_en": "Three short blasts/flashes = SOS. A whistle sound carries further than shouting.",
+          "steps_de": "Drei kurze Töne/Blitze = SOS. Ein Pfeifton trägt weiter als Rufen."
+        }
+      ]
+    }
+  ]
+}

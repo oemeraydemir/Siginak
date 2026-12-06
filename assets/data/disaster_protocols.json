@@ -1,0 +1,530 @@
+{
+  "protocols": [
+    {
+      "id": "earthquake",
+      "icon": "earthquake",
+      "color": "orange",
+      "title_tr": "Deprem",
+      "title_en": "Earthquake",
+      "title_de": "Erdbeben",
+      "phases": [
+        {
+          "phase_tr": "Sarsıntı Sırasında",
+          "phase_en": "During the Shaking",
+          "phase_de": "Während des Bebens",
+          "steps_tr": [
+            "ÇÖK – KAPAN – TUTUN. Yere çök, başını ve boynunu kollarınla koru, sağlam bir şeye tutun.",
+            "Sağlam bir masanın altına gir veya iç duvar dibinde çömel.",
+            "Pencerelerden, devrilebilecek dolap ve raflardan uzak dur.",
+            "Asansör kullanma. Asansördeysen ilk durduğu katta çık.",
+            "Araçtaysan güvenli bir yerde dur; köprü, viyadük ve ağaç altından uzak dur. Sarsıntı bitene kadar araçta kal.",
+            "Kıyıdaysan sarsıntı biter bitmez yüksek bir yere çık (tsunami riski)."
+          ],
+          "steps_en": [
+            "DROP – COVER – HOLD ON. Drop down, protect your head and neck with your arms, and hold on to something sturdy.",
+            "Get under a sturdy table or crouch next to an inner wall.",
+            "Stay away from windows and from cabinets and shelves that could fall.",
+            "Do not use elevators. If you are in one, get out at the first stop.",
+            "If driving, stop in a safe spot away from bridges, overpasses and trees. Stay in the vehicle until the shaking stops.",
+            "If you are near the coast, move to high ground as soon as the shaking stops (tsunami risk)."
+          ],
+          "steps_de": [
+            "FALLEN – DECKUNG – FESTHALTEN. Gehen Sie zu Boden, schützen Sie Kopf und Nacken mit den Armen und halten Sie sich an etwas Stabilem fest.",
+            "Gehen Sie unter einen stabilen Tisch oder kauern Sie sich an eine Innenwand.",
+            "Halten Sie Abstand zu Fenstern sowie zu Schränken und Regalen, die umfallen können.",
+            "Benutzen Sie keinen Aufzug. Sind Sie in einem, steigen Sie am nächsten Halt aus.",
+            "Beim Fahren halten Sie an einer sicheren Stelle, fern von Brücken, Überführungen und Bäumen. Bleiben Sie im Fahrzeug, bis das Beben aufhört.",
+            "Sind Sie an der Küste, gehen Sie sofort nach dem Beben auf höheres Gelände (Tsunami-Gefahr)."
+          ]
+        },
+        {
+          "phase_tr": "Sarsıntı Bittikten Sonra",
+          "phase_en": "After the Shaking",
+          "phase_de": "Nach dem Beben",
+          "steps_tr": [
+            "Artçı sarsıntılara hazır ol. Güvenliyse hızla binadan çık, merdiven kullan.",
+            "Gaz kokusu varsa elektrik düğmelerine dokunma, çakmak veya kibrit kullanma; mümkünse gaz vanasını kapat ve dışarı çık.",
+            "Hasarlı binaya geri girme. Açık, düz bir alanda bekle.",
+            "Yaralıları yerinden oynatma, boyun veya sırt yaralanması olabilir; hayati tehlike yoksa bekle ve yardım çağır.",
+            "Resmi duyuruları pilli veya el fenerli radyodan dinle.",
+            "Su, kanalizasyon ve elektrik şebekesi hasar görmüş olabilir. Suyu idareli kullan."
+          ],
+          "steps_en": [
+            "Expect aftershocks. If it is safe, leave the building quickly using the stairs.",
+            "If you smell gas, do not touch light switches or use lighters; if you can, shut off the gas valve and get outside.",
+            "Do not re-enter a damaged building. Wait in an open, flat area.",
+            "Do not move injured people; they may have neck or back injuries. Unless there is immediate danger, wait and call for help.",
+            "Follow official announcements on a battery or hand-crank radio.",
+            "Water, sewage and power networks may be damaged. Use water sparingly."
+          ],
+          "steps_de": [
+            "Rechnen Sie mit Nachbeben. Wenn es sicher ist, verlassen Sie das Gebäude zügig über die Treppe.",
+            "Bei Gasgeruch keine Lichtschalter betätigen und kein Feuer entzünden; wenn möglich, Gashahn schließen und ins Freie gehen.",
+            "Betreten Sie ein beschädigtes Gebäude nicht wieder. Warten Sie auf einer offenen, ebenen Fläche.",
+            "Bewegen Sie Verletzte nicht, sie können Hals- oder Rückenverletzungen haben. Außer bei akuter Gefahr warten Sie und rufen Sie Hilfe.",
+            "Verfolgen Sie offizielle Durchsagen über ein Batterie- oder Kurbelradio.",
+            "Wasser-, Abwasser- und Stromnetz können beschädigt sein. Gehen Sie sparsam mit Wasser um."
+          ]
+        },
+        {
+          "phase_tr": "İlk 72 Saat",
+          "phase_en": "The First 72 Hours",
+          "phase_de": "Die ersten 72 Stunden",
+          "steps_tr": [
+            "Telefonu yalnızca acil durumlarda kullan; mümkünse sesli arama yerine mesaj gönder.",
+            "Enkaz altındaysan ağzını ve burnunu bir bezle koru, toz solumamaya çalış. Boruya veya duvara vurarak ses çıkar; bağırmayı son çare olarak kullan.",
+            "Toplanma alanına git ve varsa kayıt listesine adını yazdır.",
+            "Su kaynaklarının kirlenmiş olabileceğini varsay. İçmeden önce suyu kaynat veya arıtma tableti kullan.",
+            "Yakınlarının durumunu kontrol et; yaşlılara, çocuklara ve engellilere öncelik ver.",
+            "Yaralı değilsen ve eğitimliysen resmi kurtarma ekiplerinin talimatıyla yardım et; kendini tehlikeye atma."
+          ],
+          "steps_en": [
+            "Use the phone only for emergencies; prefer text messages over calls when possible.",
+            "If trapped, cover your mouth and nose with cloth to avoid dust. Tap on a pipe or wall to make noise; shout only as a last resort.",
+            "Go to the assembly area and register your name if a list exists.",
+            "Assume water sources may be contaminated. Boil water or use purification tablets before drinking.",
+            "Check on those close to you; prioritise older people, children and people with disabilities.",
+            "If you are unhurt and trained, help only as directed by rescue teams; do not put yourself in danger."
+          ],
+          "steps_de": [
+            "Nutzen Sie das Telefon nur für Notfälle; senden Sie wenn möglich Nachrichten statt anzurufen.",
+            "Sind Sie verschüttet, schützen Sie Mund und Nase mit einem Tuch vor Staub. Klopfen Sie an Rohre oder Wände; rufen Sie nur im Notfall.",
+            "Gehen Sie zum Sammelplatz und tragen Sie sich in die Liste ein, falls es eine gibt.",
+            "Gehen Sie davon aus, dass Wasserquellen verunreinigt sein können. Kochen Sie Wasser ab oder nutzen Sie Reinigungstabletten.",
+            "Sehen Sie nach Ihren Nächsten; helfen Sie zuerst Älteren, Kindern und Menschen mit Behinderung.",
+            "Sind Sie unverletzt und geübt, helfen Sie nur nach Anweisung der Rettungskräfte; bringen Sie sich nicht in Gefahr."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flood",
+      "icon": "water",
+      "color": "blue",
+      "title_tr": "Sel & Taşkın",
+      "title_en": "Flood",
+      "title_de": "Hochwasser",
+      "phases": [
+        {
+          "phase_tr": "Önceden Hazırlık",
+          "phase_en": "Before the Flood",
+          "phase_de": "Vorbereitung",
+          "steps_tr": [
+            "Risk bölgesindeysen resmi emri beklemeden erken tahliye et.",
+            "Elektrik panosunu, su sayacını ve gaz vanasını kapat; ıslak ellerle elektriğe dokunma.",
+            "Belgeleri, ilaçları ve acil çantanı yüksek bir yere taşı veya yanına al.",
+            "Kum torbalarıyla su girişini yavaşlatabilirsin ama bunun için can güvenliğinden ödün verme.",
+            "Aracı yüksek, güvenli bir yere park et."
+          ],
+          "steps_en": [
+            "If you live in a risk area, evacuate early without waiting for an official order.",
+            "Switch off the power at the panel and shut off water and gas; never touch electrics with wet hands.",
+            "Move documents, medicines and your emergency bag to a high place or take them with you.",
+            "Sandbags can slow water entry, but never risk your safety to place them.",
+            "Park your vehicle on high, safe ground."
+          ],
+          "steps_de": [
+            "Leben Sie in einem Risikogebiet, evakuieren Sie früh und warten Sie nicht auf eine amtliche Anordnung.",
+            "Schalten Sie Strom am Sicherungskasten ab und schließen Sie Wasser und Gas; fassen Sie Elektrik nie mit nassen Händen an.",
+            "Bringen Sie Dokumente, Medikamente und Notfallrucksack an einen hohen Ort oder nehmen Sie sie mit.",
+            "Sandsäcke können das Eindringen von Wasser bremsen, aber riskieren Sie dafür nicht Ihre Sicherheit.",
+            "Parken Sie das Fahrzeug auf hohem, sicherem Gelände."
+          ]
+        },
+        {
+          "phase_tr": "Sel Sırasında",
+          "phase_en": "During the Flood",
+          "phase_de": "Während des Hochwassers",
+          "steps_tr": [
+            "Akan suya girme. 15 cm akan su bile yürürken dengeni bozabilir.",
+            "30 cm su bir aracı sürükleyebilir. Sel suyuyla dolu yola araçla girme.",
+            "Su içinde sürüklenirsen akıntıya karşı yüzme; akıntıyla birlikte git ve kıyıya doğru çapraz ilerle.",
+            "Elektrik direklerinden ve kopmuş kablolardan uzak dur; su elektriği iletir.",
+            "Mahsur kalırsan yüksek bir yere veya çatıya çık, orada kal ve parlak bir bezle işaret ver; acil yardımı ara (112 / 911)."
+          ],
+          "steps_en": [
+            "Do not walk through moving water. Even 15 cm can knock you off your feet.",
+            "30 cm of water can carry a car away. Do not drive into flooded roads.",
+            "If swept away, do not fight the current; go with it and angle towards the bank.",
+            "Stay away from power poles and downed cables; water conducts electricity.",
+            "If trapped, move to high ground or a roof, stay there and signal with a bright cloth; call emergency services (112 / 911)."
+          ],
+          "steps_de": [
+            "Gehen Sie nicht durch fließendes Wasser. Schon 15 cm können Sie umwerfen.",
+            "30 cm Wasser können ein Auto wegtragen. Fahren Sie nicht in überflutete Straßen.",
+            "Werden Sie mitgerissen, kämpfen Sie nicht gegen die Strömung; treiben Sie mit und halten Sie schräg aufs Ufer zu.",
+            "Halten Sie Abstand zu Strommasten und gerissenen Kabeln; Wasser leitet Strom.",
+            "Sind Sie eingeschlossen, gehen Sie auf höheres Gelände oder das Dach, bleiben Sie dort und geben Sie Zeichen mit einem hellen Tuch; rufen Sie den Notruf (112 / 911)."
+          ]
+        },
+        {
+          "phase_tr": "Sel Sonrası",
+          "phase_en": "After the Flood",
+          "phase_de": "Nach dem Hochwasser",
+          "steps_tr": [
+            "Geri dönmeden önce yetkililerin izin vermesini bekle.",
+            "Sel suyuyla temas ettiysen ellerini ve cildini sabunlu suyla yıka; sel suyu kirleticiler içerir.",
+            "Elektrik sistemini bir uzman kontrol etmeden düğmelere ve prizlere dokunma.",
+            "Sel suyuyla temas eden gıdaları at. Kapalı konserveleri yıkayıp dezenfekte ettikten sonra kullanabilirsin.",
+            "Binanın yapısal hasarını uzmana kontrol ettir; hasar gözle görünmeyebilir.",
+            "Bodrum ve kapalı alanları havalandır; küf ve zararlı gazlar birikebilir."
+          ],
+          "steps_en": [
+            "Wait for authorities to say it is safe before returning.",
+            "If you touched floodwater, wash hands and skin with soap and clean water; it carries contaminants.",
+            "Do not touch switches or sockets until an expert has checked the electrics.",
+            "Throw away food that touched floodwater. Sealed cans can be used after washing and disinfecting.",
+            "Have an expert check the building for structural damage; it may not be visible.",
+            "Ventilate basements and enclosed spaces; mould and harmful gases can build up."
+          ],
+          "steps_de": [
+            "Warten Sie auf die Freigabe der Behörden, bevor Sie zurückkehren.",
+            "Hatten Sie Kontakt mit Hochwasser, waschen Sie Hände und Haut mit Seife und sauberem Wasser; es enthält Schadstoffe.",
+            "Berühren Sie Schalter und Steckdosen erst, wenn eine Fachkraft die Elektrik geprüft hat.",
+            "Werfen Sie Lebensmittel weg, die mit Hochwasser in Kontakt kamen. Verschlossene Dosen können nach Waschen und Desinfizieren verwendet werden.",
+            "Lassen Sie das Gebäude von einer Fachkraft auf Bauschäden prüfen; sie sind nicht immer sichtbar.",
+            "Lüften Sie Keller und geschlossene Räume; Schimmel und schädliche Gase können sich ansammeln."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fire",
+      "icon": "fire",
+      "color": "red",
+      "title_tr": "Yangın & Tahliye",
+      "title_en": "Fire & Evacuation",
+      "title_de": "Brand & Evakuierung",
+      "phases": [
+        {
+          "phase_tr": "Yangın Çıktığında",
+          "phase_en": "When a Fire Starts",
+          "phase_de": "Wenn ein Brand ausbricht",
+          "steps_tr": [
+            "Alarm ver: binadakileri uyar ve acil yardımı ara (112 / 911).",
+            "Yangın küçükse, kullanmayı biliyorsan ve çıkış arkandaysa söndürmeyi dene. Alev büyüyorsa hemen kaç.",
+            "Kaçarken kapıları kapat; bu yangının ve dumanın yayılmasını yavaşlatır.",
+            "Kapıyı açmadan önce elinin tersiyle dokun. Sıcaksa AÇMA, başka yol ara.",
+            "Duman varsa yere yakın ilerle ve ağzını burnunu nemli bir bezle kapat; duman zehirlidir.",
+            "Merdiven kullan, asansör kullanma."
+          ],
+          "steps_en": [
+            "Raise the alarm: warn everyone in the building and call emergency services (112 / 911).",
+            "Only if the fire is small, you know how to use an extinguisher and your exit is behind you, try to put it out. If it grows, leave at once.",
+            "Close doors behind you as you leave; this slows the spread of fire and smoke.",
+            "Before opening a door, touch it with the back of your hand. If it is hot, do NOT open it; find another way.",
+            "In smoke, stay low and cover mouth and nose with a damp cloth; smoke is toxic.",
+            "Use the stairs, never the elevator."
+          ],
+          "steps_de": [
+            "Alarmieren Sie: warnen Sie alle im Gebäude und rufen Sie den Notruf (112 / 911).",
+            "Nur wenn das Feuer klein ist, Sie einen Feuerlöscher bedienen können und der Ausgang hinter Ihnen liegt, versuchen Sie zu löschen. Wächst es, verlassen Sie sofort den Ort.",
+            "Schließen Sie beim Verlassen die Türen hinter sich; das verlangsamt Feuer und Rauch.",
+            "Berühren Sie eine Tür vor dem Öffnen mit dem Handrücken. Ist sie heiß, öffnen Sie sie NICHT; suchen Sie einen anderen Weg.",
+            "Bleiben Sie im Rauch tief und bedecken Sie Mund und Nase mit einem feuchten Tuch; Rauch ist giftig.",
+            "Benutzen Sie die Treppe, nie den Aufzug."
+          ]
+        },
+        {
+          "phase_tr": "Odada Mahsur Kalırsan",
+          "phase_en": "If You Are Trapped in a Room",
+          "phase_de": "Wenn Sie im Raum eingeschlossen sind",
+          "steps_tr": [
+            "Kapıyı kapat ve alt aralığı ıslak havlu veya giysiyle tıka.",
+            "Acil yardımı ara (112 / 911) ve bulunduğun yeri, kat ve oda numarasını söyle.",
+            "Pencereye git, kendini göster ve parlak bir kumaşı sallayarak yardım iste. Odan dumanla dolarsa pencereyi kısa süre aç.",
+            "Atlamak son çaredir; mümkünse itfaiyeyi bekle.",
+            "Yere yakın kal, nefesini sakin tut ve sakin ol."
+          ],
+          "steps_en": [
+            "Close the door and seal the gap at the bottom with a wet towel or clothing.",
+            "Call emergency services (112 / 911) and give your exact location, floor and room.",
+            "Go to a window, make yourself visible and signal with a bright cloth. If the room fills with smoke, open the window briefly.",
+            "Jumping is a last resort; wait for the fire service if you can.",
+            "Stay low, breathe calmly and keep calm."
+          ],
+          "steps_de": [
+            "Schließen Sie die Tür und dichten Sie den Spalt unten mit einem nassen Handtuch oder Kleidung ab.",
+            "Rufen Sie den Notruf (112 / 911) und nennen Sie Ihren genauen Standort, Stockwerk und Raum.",
+            "Gehen Sie ans Fenster, machen Sie sich sichtbar und winken Sie mit einem hellen Tuch. Füllt sich der Raum mit Rauch, öffnen Sie das Fenster kurz.",
+            "Springen ist der letzte Ausweg; warten Sie nach Möglichkeit auf die Feuerwehr.",
+            "Bleiben Sie tief, atmen Sie ruhig und bleiben Sie gelassen."
+          ]
+        },
+        {
+          "phase_tr": "Tahliye Sonrası",
+          "phase_en": "After Evacuation",
+          "phase_de": "Nach der Evakuierung",
+          "steps_tr": [
+            "Toplanma noktasında herkesin dışarı çıktığını kontrol et.",
+            "Hiç kimse için binaya geri girme; bunu itfaiyeye bırak ve eksik kişileri onlara bildir.",
+            "Dumana maruz kaldıysan belirti olmasa bile sağlık kontrolü yaptır.",
+            "Bina güvenli ilan edilmeden içeri girme."
+          ],
+          "steps_en": [
+            "At the assembly point, check that everyone is out.",
+            "Do not go back in for anyone; leave that to the fire service and tell them who is missing.",
+            "If you breathed smoke, get a medical check even if you feel fine.",
+            "Do not re-enter until the building is declared safe."
+          ],
+          "steps_de": [
+            "Prüfen Sie am Sammelplatz, ob alle draußen sind.",
+            "Gehen Sie für niemanden zurück ins Gebäude; überlassen Sie das der Feuerwehr und melden Sie, wer fehlt.",
+            "Haben Sie Rauch eingeatmet, lassen Sie sich auch ohne Beschwerden ärztlich untersuchen.",
+            "Betreten Sie das Gebäude erst, wenn es freigegeben ist."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "war_conflict",
+      "icon": "shield",
+      "color": "grey",
+      "title_tr": "Silahlı Çatışma & Savaş",
+      "title_en": "Armed Conflict",
+      "title_de": "Bewaffneter Konflikt",
+      "phases": [
+        {
+          "phase_tr": "Sığınak Hazırlığı",
+          "phase_en": "Shelter Preparation",
+          "phase_de": "Vorbereitung",
+          "steps_tr": [
+            "En az 3 günlük su (kişi başı günde yaklaşık 3 litre) ve dayanıklı gıda stokla.",
+            "İlaçları, pansuman malzemelerini, el fenerini ve pilli radyoyu hazırla.",
+            "Bodrum veya iç duvarları olan, az pencereli bir oda belirle.",
+            "Kimlik ve önemli belgelerin kopyalarını su geçirmez bir torbada sakla.",
+            "Aile için buluşma noktası ve iletişim planı belirle."
+          ],
+          "steps_en": [
+            "Store at least 3 days of water (about 3 litres per person per day) and non-perishable food.",
+            "Prepare medicines, dressings, a torch and a battery radio.",
+            "Choose a basement or an inner room with few windows.",
+            "Keep copies of ID and key documents in a waterproof bag.",
+            "Agree a family meeting point and a communication plan."
+          ],
+          "steps_de": [
+            "Lagern Sie Wasser für mindestens 3 Tage (etwa 3 Liter pro Person und Tag) und haltbare Lebensmittel.",
+            "Halten Sie Medikamente, Verbandmaterial, eine Taschenlampe und ein Batterieradio bereit.",
+            "Wählen Sie einen Keller oder einen Innenraum mit wenigen Fenstern.",
+            "Bewahren Sie Kopien von Ausweis und wichtigen Dokumenten in einer wasserdichten Tasche auf.",
+            "Legen Sie einen Treffpunkt und einen Kommunikationsplan für die Familie fest."
+          ]
+        },
+        {
+          "phase_tr": "Aktif Çatışma Sırasında",
+          "phase_en": "During Active Conflict",
+          "phase_de": "Während aktiver Kampfhandlungen",
+          "steps_tr": [
+            "Yere yat veya iç bir alana geç; pencerelerden ve cam yüzeylerden uzak dur.",
+            "Sokağa çıkma yasağı varsa uy.",
+            "Sosyal medya yerine resmi yetkililerin duyurularını takip et.",
+            "Terk edilmiş araç, çanta veya paket gibi şüpheli nesnelere dokunma ve uzaklaş.",
+            "Elektrik, su ve iletişim kesilebilir; yedek plan yap.",
+            "Telefon pilini koru; ekran parlaklığını düşür ve gereksiz uygulamaları kapat."
+          ],
+          "steps_en": [
+            "Get down or move to an inner area; stay away from windows and glass.",
+            "Obey any curfew.",
+            "Follow official announcements, not social media rumours.",
+            "Do not touch suspicious objects such as abandoned vehicles, bags or packages; move away.",
+            "Power, water and communications may be cut; have a backup plan.",
+            "Save phone battery: lower screen brightness and close unneeded apps."
+          ],
+          "steps_de": [
+            "Gehen Sie zu Boden oder in einen Innenbereich; halten Sie Abstand zu Fenstern und Glas.",
+            "Befolgen Sie Ausgangssperren.",
+            "Verfolgen Sie amtliche Durchsagen statt Gerüchten in sozialen Medien.",
+            "Berühren Sie verdächtige Gegenstände wie verlassene Fahrzeuge, Taschen oder Pakete nicht; gehen Sie weg.",
+            "Strom, Wasser und Kommunikation können ausfallen; haben Sie einen Notfallplan.",
+            "Schonen Sie den Akku: Display dunkler stellen und unnötige Apps schließen."
+          ]
+        },
+        {
+          "phase_tr": "Tahliye Kararı",
+          "phase_en": "Deciding to Evacuate",
+          "phase_de": "Entscheidung zur Evakuierung",
+          "steps_tr": [
+            "Yalnızca resmi olarak ilan edilen güvenli koridorları ve saatleri kullan.",
+            "Mümkünse gündüz ve başkalarıyla birlikte yola çık; kimseye rotanı bildirmeden yalnız ayrılma.",
+            "Köprü, tünel ve dar geçitlerde dikkatli ol; hasarlı olabilirler.",
+            "Yakıt deposunu mümkün olduğunca dolu tut.",
+            "Drone veya uçak sesi duyarsan açık alandan uzaklaş ve korunaklı bir yere geç.",
+            "Kimlik, ilaç, su, şarj aleti ve yedek pil çantanda olsun."
+          ],
+          "steps_en": [
+            "Use only officially announced safe corridors and times.",
+            "If possible travel in daylight and with others; tell someone your route before leaving.",
+            "Take care on bridges, tunnels and narrow passes; they may be damaged.",
+            "Keep the fuel tank as full as you can.",
+            "If you hear drones or aircraft, leave open ground and take cover.",
+            "Keep ID, medicines, water, a charger and a power bank in your bag."
+          ],
+          "steps_de": [
+            "Nutzen Sie nur amtlich bekannt gegebene sichere Korridore und Zeiten.",
+            "Reisen Sie wenn möglich bei Tageslicht und mit anderen; sagen Sie jemandem Ihre Route.",
+            "Seien Sie auf Brücken, in Tunneln und engen Passagen vorsichtig; sie können beschädigt sein.",
+            "Halten Sie den Tank möglichst voll.",
+            "Hören Sie Drohnen oder Flugzeuge, verlassen Sie offenes Gelände und suchen Sie Deckung.",
+            "Haben Sie Ausweis, Medikamente, Wasser, Ladegerät und Powerbank in der Tasche."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chemical",
+      "icon": "warning",
+      "color": "yellow",
+      "title_tr": "Kimyasal / Nükleer Tehlike",
+      "title_en": "Chemical / Nuclear Hazard",
+      "title_de": "Chemische / nukleare Gefahr",
+      "phases": [
+        {
+          "phase_tr": "Uyarı Aldığında",
+          "phase_en": "When You Receive a Warning",
+          "phase_de": "Bei einer Warnung",
+          "steps_tr": [
+            "İçeri gir ve içeride kal; dışarıda kalma.",
+            "Pencere, kapı ve havalandırma açıklıklarını bant ve ıslak havluyla kapat.",
+            "Klima ve vantilatörleri kapat.",
+            "Resmi açıklamaları pilli radyodan takip et.",
+            "Uzun kollu giysi giy; cildini kapat."
+          ],
+          "steps_en": [
+            "Go inside and stay inside; do not stay outdoors.",
+            "Seal windows, doors and vents with tape and damp towels.",
+            "Turn off air conditioning and fans.",
+            "Follow official instructions on a battery radio.",
+            "Wear long sleeves and cover your skin."
+          ],
+          "steps_de": [
+            "Gehen Sie hinein und bleiben Sie drinnen; bleiben Sie nicht im Freien.",
+            "Dichten Sie Fenster, Türen und Lüftungsöffnungen mit Klebeband und feuchten Tüchern ab.",
+            "Schalten Sie Klimaanlage und Ventilatoren aus.",
+            "Verfolgen Sie amtliche Hinweise über ein Batterieradio.",
+            "Tragen Sie lange Ärmel und bedecken Sie die Haut."
+          ]
+        },
+        {
+          "phase_tr": "Kimyasal Temas Sonrası",
+          "phase_en": "After Chemical Exposure",
+          "phase_de": "Nach Kontakt mit Chemikalien",
+          "steps_tr": [
+            "Maruz kaldıysan kirlenmiş alandan uzaklaş; rüzgâra karşı veya yüksek bir yere git.",
+            "Kirlenmiş giysileri çıkar ve plastik torbaya koyup kapat.",
+            "Cildi ve gözleri bol suyla en az 15 dakika yıka.",
+            "Ağzına bulaştıysa çalkala ve tükür; yutma.",
+            "Acil yardımı ara (112 / 911) veya en yakın sağlık kuruluşuna git ve temas ettiğin maddeyi söyle."
+          ],
+          "steps_en": [
+            "If exposed, leave the contaminated area; move upwind or to higher ground.",
+            "Remove contaminated clothing and seal it in a plastic bag.",
+            "Rinse skin and eyes with plenty of water for at least 15 minutes.",
+            "If it got in your mouth, rinse and spit; do not swallow.",
+            "Call emergency services (112 / 911) or go to the nearest medical facility and say what you were exposed to."
+          ],
+          "steps_de": [
+            "Waren Sie betroffen, verlassen Sie das verseuchte Gebiet; gehen Sie gegen den Wind oder auf höheres Gelände.",
+            "Ziehen Sie verschmutzte Kleidung aus und verschließen Sie sie in einem Plastikbeutel.",
+            "Spülen Sie Haut und Augen mindestens 15 Minuten mit reichlich Wasser.",
+            "Kam es in den Mund, spülen Sie aus und spucken Sie; nicht schlucken.",
+            "Rufen Sie den Notruf (112 / 911) oder gehen Sie zur nächsten medizinischen Einrichtung und nennen Sie den Stoff."
+          ]
+        },
+        {
+          "phase_tr": "Nükleer Patlama / Serpinti",
+          "phase_en": "Nuclear Blast / Fallout",
+          "phase_de": "Nukleare Explosion / Fallout",
+          "steps_tr": [
+            "Patlamadan sonra ilk dakikalar içinde en yakın sağlam binaya, mümkünse ortasına veya bodruma gir.",
+            "En az 24 saat, resmi açıklama gelene kadar içeride kal.",
+            "Havalandırmayı kapat. Depolanmış su ve gıdayı kullan.",
+            "Radyoyu dinle; risk, patlamaya uzaklığa ve rüzgâr yönüne bağlıdır.",
+            "Dışarıda kaldıysan dış giysilerini çıkar, sabun ve suyla yıkan, temiz giysi giy.",
+            "Potasyum iyodür (KI) yalnızca tiroidi korur; sadece resmi öneri üzerine al."
+          ],
+          "steps_en": [
+            "In the first minutes after a blast, get into the nearest solid building, ideally its centre or basement.",
+            "Stay inside for at least 24 hours or until officials say otherwise.",
+            "Shut off ventilation. Use stored water and food.",
+            "Listen to the radio; risk depends on distance from the blast and wind direction.",
+            "If you were outside, remove outer clothing, wash with soap and water and put on clean clothes.",
+            "Potassium iodide (KI) protects only the thyroid; take it only on official advice."
+          ],
+          "steps_de": [
+            "Gehen Sie in den ersten Minuten nach einer Explosion in das nächste stabile Gebäude, möglichst in die Mitte oder den Keller.",
+            "Bleiben Sie mindestens 24 Stunden drinnen oder bis Behörden etwas anderes sagen.",
+            "Schalten Sie die Lüftung ab. Nutzen Sie gelagertes Wasser und Essen.",
+            "Hören Sie Radio; das Risiko hängt von Entfernung zur Explosion und Windrichtung ab.",
+            "Waren Sie draußen, ziehen Sie die Oberkleidung aus, waschen Sie sich mit Seife und Wasser und ziehen Sie saubere Kleidung an.",
+            "Kaliumiodid (KI) schützt nur die Schilddrüse; nehmen Sie es nur auf amtliche Empfehlung."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "winter_survival",
+      "icon": "snow",
+      "color": "lightblue",
+      "title_tr": "Aşırı Soğuk & Fırtına",
+      "title_en": "Extreme Cold & Storm",
+      "title_de": "Extreme Kälte & Sturm",
+      "phases": [
+        {
+          "phase_tr": "Soğukta Hayatta Kalma",
+          "phase_en": "Surviving the Cold",
+          "phase_de": "In der Kälte überleben",
+          "steps_tr": [
+            "Hipotermi (aşırı soğuma) belirtileri: titreme, uyuşukluk, kafa karışıklığı, konuşma bozukluğu. Kişiyi sıcak ve kuru bir yere al, acil yardımı ara ve nazikçe taşı.",
+            "Islak giysileri çıkar. Kuru ve kat kat giyin; pamuk yerine yün veya sentetik tercih et.",
+            "Rüzgârdan korunan bir sığınak bul veya yap; kardan bile sığınak yapılabilir.",
+            "Sıcak, şekerli içecekler ve yüksek kalorili yiyecekler tüket; alkol içme.",
+            "Donmuş bölgeyi ovma. Ilık (sıcak değil) suyla yavaşça ısıt; yeniden donma riski varsa ısıtma.",
+            "Hareketli kal ama terleme; hareketsizlik ısı kaybını artırır."
+          ],
+          "steps_en": [
+            "Signs of hypothermia: shivering, numbness, confusion, slurred speech. Move the person somewhere warm and dry, call emergency services and handle them gently.",
+            "Remove wet clothing. Wear dry layers; prefer wool or synthetics to cotton.",
+            "Find or build a shelter out of the wind; even snow can be used.",
+            "Have warm sweet drinks and high-calorie food; avoid alcohol.",
+            "Do not rub frostbitten skin. Warm it slowly in lukewarm (not hot) water; do not warm it if it may refreeze.",
+            "Keep moving without sweating; staying still increases heat loss."
+          ],
+          "steps_de": [
+            "Zeichen von Unterkühlung: Zittern, Taubheit, Verwirrtheit, undeutliche Sprache. Bringen Sie die Person an einen warmen, trockenen Ort, rufen Sie den Notruf und gehen Sie behutsam mit ihr um.",
+            "Ziehen Sie nasse Kleidung aus. Tragen Sie trockene Schichten; Wolle oder Kunstfaser statt Baumwolle.",
+            "Finden oder bauen Sie einen windgeschützten Unterstand; selbst Schnee lässt sich nutzen.",
+            "Trinken Sie warme, gezuckerte Getränke und essen Sie energiereich; vermeiden Sie Alkohol.",
+            "Reiben Sie erfrorene Haut nicht. Wärmen Sie sie langsam in lauwarmem (nicht heißem) Wasser; nicht aufwärmen, wenn sie wieder gefrieren kann.",
+            "Bleiben Sie in Bewegung, ohne zu schwitzen; Stillstand erhöht den Wärmeverlust."
+          ]
+        },
+        {
+          "phase_tr": "Araçta Mahsur Kalırsan",
+          "phase_en": "Stranded in a Vehicle",
+          "phase_de": "Im Fahrzeug festsitzen",
+          "steps_tr": [
+            "Fırtınada araçta kal; araç seni korur ve kurtarıcılar onu daha kolay görür.",
+            "Egzoz borusunun karla tıkanmadığından emin ol; karbonmonoksit zehirlenmesi öldürür.",
+            "Isınmak için motoru ara ara kısa süre çalıştır ve camı hafifçe aç; yakıtı idareli kullan.",
+            "Parlak renkli bir bezi antene veya araç dışına bağla.",
+            "Ellerini ve ayaklarını sık sık hareket ettir; uykuya dalma."
+          ],
+          "steps_en": [
+            "In a storm stay in the vehicle; it shelters you and rescuers can spot it more easily.",
+            "Make sure the exhaust pipe is not blocked by snow; carbon monoxide poisoning kills.",
+            "Run the engine only briefly now and then to warm up, with a window slightly open; save fuel.",
+            "Tie a bright cloth to the antenna or outside the vehicle.",
+            "Move hands and feet often; do not fall asleep."
+          ],
+          "steps_de": [
+            "Bleiben Sie im Sturm im Fahrzeug; es schützt Sie und Retter sehen es leichter.",
+            "Achten Sie darauf, dass der Auspuff nicht von Schnee verstopft ist; Kohlenmonoxidvergiftung kann tödlich sein.",
+            "Lassen Sie den Motor nur gelegentlich kurz zum Aufwärmen laufen, mit leicht geöffnetem Fenster; sparen Sie Kraftstoff.",
+            "Binden Sie ein helles Tuch an die Antenne oder außen am Fahrzeug fest.",
+            "Bewegen Sie Hände und Füße oft; schlafen Sie nicht ein."
+          ]
+        }
+      ]
+    }
+  ]
+}

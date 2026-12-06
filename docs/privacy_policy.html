@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sığınak — Gizlilik Politikası / Privacy Policy / Datenschutz</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+         background: #0d1117; color: #c9d1d9; line-height: 1.7; }
+  .container { max-width: 780px; margin: 0 auto; padding: 40px 24px 80px; }
+  .lang-switcher { display: flex; gap: 10px; margin-bottom: 36px; }
+  .lang-btn { padding: 6px 16px; border: 1px solid #30363d; border-radius: 6px;
+               background: #161b22; color: #8b949e; cursor: pointer; font-size: 14px; }
+  .lang-btn.active { background: #1f6feb; border-color: #1f6feb; color: #fff; }
+  .section { display: none; }
+  .section.active { display: block; }
+  h1 { font-size: 28px; color: #e6edf3; margin-bottom: 8px; }
+  .subtitle { color: #8b949e; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 18px; color: #e6edf3; margin: 28px 0 10px; }
+  p { color: #c9d1d9; margin-bottom: 10px; }
+  ul { padding-left: 20px; margin-bottom: 10px; }
+  li { margin-bottom: 6px; }
+  .highlight { background: #1f6feb22; border: 1px solid #1f6feb44;
+               border-radius: 8px; padding: 14px 16px; margin: 20px 0; }
+  .highlight strong { color: #58a6ff; }
+  a { color: #58a6ff; }
+  footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid #21262d;
+           font-size: 13px; color: #6e7681; }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-switcher">
+    <button class="lang-btn active" onclick="show('tr')">🇹🇷 Türkçe</button>
+    <button class="lang-btn" onclick="show('en')">🇬🇧 English</button>
+    <button class="lang-btn" onclick="show('de')">🇩🇪 Deutsch</button>
+  </div>
+
+  <!-- ── TÜRKÇE ─────────────────────────────────────────── -->
+  <div class="section active" id="sec-tr">
+    <h1>🔒 Gizlilik Politikası</h1>
+    <p class="subtitle">Son güncelleme: Temmuz 2025 · Sığınak uygulaması</p>
+
+    <div class="highlight">
+      <strong>Önemli:</strong> Sığınak, verilerini hiçbir sunucuya göndermez.
+      Verilerin cihazında saklanır ve hiçbir sunucuya gönderilmez. Yalnızca günlük girişleri PIN ile şifrelenir.
+    </div>
+
+    <h2>1. Toplanan Veriler</h2>
+    <p>Sığınak uygulaması kişisel veri <strong>toplamaz, göndermez veya satmaz</strong>.
+    Oluşturduğun tüm veriler (aile planı, günlük, notlar) yalnızca cihazında saklanır.</p>
+
+    <h2>2. Yerel Depolama</h2>
+    <ul>
+      <li>Aile üyesi bilgileri: <code>SharedPreferences</code> (cihazın güvenli depolamasında: Android Keystore / iOS Keychain)</li>
+      <li>Günlük girişleri: <code>Isar DB</code> (AES-256-CBC şifreli, PBKDF2 anahtar türetme)</li>
+      <li>Ayarlar: <code>SharedPreferences</code></li>
+      <li>Premium durum: <code>SharedPreferences</code></li>
+    </ul>
+
+    <h2>3. İzinler</h2>
+    <ul>
+      <li><strong>CAMERA / FLASH:</strong> Morse SOS ışık sinyali için</li>
+      <li><strong>BLUETOOTH:</strong> BLE mesh mesajlaşma için (isteğe bağlı)</li>
+      <li><strong>VIBRATE:</strong> Turnike alarmı için</li>
+      <li><strong>INTERNET:</strong> Yalnızca isteğe bağlı online radyo akışı ve Google Play satın alma işlemleri için</li>
+<li><strong>Sesli okuma:</strong> İlk yardım adımları, cihazının kendi metin okuma motoruyla okunur. Metin uygulamamız tarafından hiçbir sunucuya gönderilmez; ses motoru cihazının sistem bileşenidir ve kendi gizlilik koşullarına tabidir.</li>
+      <li><strong>LOCATION:</strong> BLE cihaz taraması için (Android gereksinimi) ve yalnızca sizin açtığınız “Konumumu ekle” seçeneğiyle acil mesaja konum eklemek için. Konum saklanmaz ve bize gönderilmez; mesajı siz paylaşırsanız seçtiğiniz alıcıya gider.</li>
+    </ul>
+
+    <h2>4. Üçüncü Taraf Hizmetler</h2>
+    <p><strong>Google Play Billing:</strong> Sığınak Pro satın alımları Google Play altyapısı
+    üzerinden işlenir. Google'ın gizlilik politikası geçerlidir.</p>
+    <p>Başka hiçbir analitik, reklam veya izleme hizmeti kullanılmamaktadır.</p>
+
+    <h2>5. Çocukların Gizliliği</h2>
+    <p>Bu uygulama 13 yaş altı çocuklara yönelik değildir.</p>
+
+    <h2>6. İletişim</h2>
+    <p>Sorularınız için: <a href="mailto:privacy@siginak.app">privacy@siginak.app</a></p>
+  </div>
+
+  <!-- ── ENGLISH ─────────────────────────────────────────── -->
+  <div class="section" id="sec-en">
+    <h1>🔒 Privacy Policy</h1>
+    <p class="subtitle">Last updated: July 2025 · Sığınak app</p>
+
+    <div class="highlight">
+      <strong>Key fact:</strong> Sığınak never sends your data to any server.
+      Your data is stored on your device and is not sent to any server. Only journal entries are encrypted with your PIN.
+    </div>
+
+    <h2>1. Data Collection</h2>
+    <p>Sığınak does <strong>not collect, transmit, or sell</strong> any personal data.
+    All content you create (family plan, journal, notes) is stored exclusively on your device.</p>
+
+    <h2>2. Local Storage</h2>
+    <ul>
+      <li>Family member info: <code>SharedPreferences</code> (in the device's secure storage: Android Keystore / iOS Keychain)</li>
+      <li>Journal entries: <code>Isar DB</code> (AES-256-CBC encrypted, PBKDF2 key derivation)</li>
+      <li>Settings &amp; preferences: <code>SharedPreferences</code></li>
+      <li>Premium status: <code>SharedPreferences</code></li>
+    </ul>
+
+    <h2>3. Permissions</h2>
+    <ul>
+      <li><strong>CAMERA / FLASH:</strong> Morse SOS light signaling only</li>
+      <li><strong>BLUETOOTH:</strong> Optional BLE mesh messaging</li>
+      <li><strong>VIBRATE:</strong> Tourniquet alert timer</li>
+      <li><strong>INTERNET:</strong> Optional online radio streams and Google Play purchases only</li>
+<li><strong>Read aloud:</strong> First-aid steps are read by your device's own text-to-speech engine. Our app sends no text to any server; the speech engine is a system component of your device and is subject to its own privacy terms.</li>
+      <li><strong>LOCATION:</strong> Required by Android for BLE device scanning, and, only if you switch on “Add my location”, to add your position to an emergency message. Location is not stored and not sent to us; if you share the message it goes to the recipient you choose.</li>
+    </ul>
+
+    <h2>4. Third-Party Services</h2>
+    <p><strong>Google Play Billing:</strong> Sığınak Pro purchases are processed via
+    Google Play. Google's privacy policy applies to those transactions.</p>
+    <p>No analytics, advertising, or tracking SDKs are used.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>This app is not directed at children under 13.</p>
+
+    <h2>6. Contact</h2>
+    <p>For privacy inquiries: <a href="mailto:privacy@siginak.app">privacy@siginak.app</a></p>
+  </div>
+
+  <!-- ── DEUTSCH ─────────────────────────────────────────── -->
+  <div class="section" id="sec-de">
+    <h1>🔒 Datenschutzerklärung</h1>
+    <p class="subtitle">Letzte Aktualisierung: Juli 2025 · Sığınak App</p>
+
+    <div class="highlight">
+      <strong>Wichtig:</strong> Sığınak sendet keine Daten an Server.
+      Deine Daten werden auf deinem Gerät gespeichert und an keinen Server gesendet. Nur Tagebucheinträge werden mit deiner PIN verschlüsselt.
+    </div>
+
+    <h2>1. Datenerhebung</h2>
+    <p>Sığınak erhebt, übermittelt oder verkauft <strong>keine personenbezogenen Daten</strong>.
+    Alle erstellten Inhalte (Familienplan, Tagebuch, Notizen) werden ausschließlich
+    lokal auf dem Gerät gespeichert.</p>
+
+    <h2>2. Lokale Speicherung</h2>
+    <ul>
+      <li>Familienmitglieder: <code>SharedPreferences</code> (im sicheren Speicher des Geräts: Android Keystore / iOS Keychain)</li>
+      <li>Tagebucheinträge: <code>Isar DB</code> (AES-256-CBC, PBKDF2)</li>
+      <li>Einstellungen: <code>SharedPreferences</code></li>
+      <li>Premium-Status: <code>SharedPreferences</code></li>
+    </ul>
+
+    <h2>3. Berechtigungen</h2>
+    <ul>
+      <li><strong>KAMERA / FLASH:</strong> Morse-SOS Lichtsignal</li>
+      <li><strong>BLUETOOTH:</strong> Optionales BLE-Mesh-Messaging</li>
+      <li><strong>VIBRATE:</strong> Tourniquet-Alarm</li>
+      <li><strong>INTERNET:</strong> Nur optionale Online-Radiostreams und Google-Play-Käufe</li>
+<li><strong>Vorlesen:</strong> Erste-Hilfe-Schritte werden von der Sprachausgabe Ihres Geräts vorgelesen. Unsere App sendet keinen Text an einen Server; die Sprachausgabe ist eine Systemkomponente Ihres Geräts mit eigenen Datenschutzbedingungen.</li>
+      <li><strong>STANDORT:</strong> Android-Pflicht für BLE-Gerätescan und nur auf Ihren Wunsch („Meinen Standort hinzufügen“) für Notfallnachrichten. Der Standort wird nicht gespeichert und nicht an uns übertragen; teilen Sie die Nachricht, geht sie an den von Ihnen gewählten Empfänger.</li>
+    </ul>
+
+    <h2>4. Drittanbieter</h2>
+    <p><strong>Google Play Billing:</strong> Sığınak Pro-Käufe werden über Google Play
+    abgewickelt. Die Datenschutzrichtlinie von Google gilt für diese Transaktionen.</p>
+    <p>Es werden keine Analyse-, Werbe- oder Tracking-SDKs verwendet.</p>
+
+    <h2>5. Datenschutz für Kinder</h2>
+    <p>Diese App richtet sich nicht an Kinder unter 13 Jahren.</p>
+
+    <h2>6. Kontakt</h2>
+    <p>Datenschutzanfragen: <a href="mailto:privacy@siginak.app">privacy@siginak.app</a></p>
+  </div>
+
+  <footer>© 2026 Sığınak · <a href="mailto:privacy@siginak.app">privacy@siginak.app</a></footer>
+</div>
+
+<script>
+function show(lang) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('sec-' + lang).classList.add('active');
+  event.target.classList.add('active');
+  document.documentElement.lang = lang;
+}
+</script>
+</body>
+</html>

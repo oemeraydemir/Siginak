@@ -1,0 +1,463 @@
+{
+ "questions": [
+  {
+   "id": "cpr_start",
+   "q_tr": "Bir kişi yanıt vermiyor ve normal nefes almıyor. İlk yapmanız gereken nedir?",
+   "q_en": "A person is unresponsive and not breathing normally. What should you do first?",
+   "q_de": "Eine Person reagiert nicht und atmet nicht normal. Was tun Sie zuerst?",
+   "options": [
+    {
+     "tr": "Yüzüne su serpip beklemek",
+     "en": "Splash water on the face and wait",
+     "de": "Wasser ins Gesicht spritzen und abwarten"
+    },
+    {
+     "tr": "Acil yardımı aramak (veya aratmak) ve kalp masajına başlamak",
+     "en": "Call (or have someone call) emergency services and start chest compressions",
+     "de": "Notruf wählen (oder wählen lassen) und mit der Herzdruckmassage beginnen"
+    },
+    {
+     "tr": "Ağzına su vermek",
+     "en": "Give water by mouth",
+     "de": "Wasser einflößen"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Normal nefes yoksa kalp durmuş olabilir. Yardım çağırmak ve hemen göğüs basısına başlamak hayat kurtarır.",
+   "expl_en": "Without normal breathing the heart may have stopped. Calling for help and starting compressions at once saves lives.",
+   "expl_de": "Ohne normale Atmung kann das Herz stehen. Hilfe rufen und sofort drücken rettet Leben."
+  },
+  {
+   "id": "cpr_rate",
+   "q_tr": "Yetişkinde kalp masajında doğru derinlik ve hız hangisidir?",
+   "q_en": "What are the right depth and rate for chest compressions in an adult?",
+   "q_de": "Welche Drucktiefe und Frequenz sind bei Erwachsenen richtig?",
+   "options": [
+    {
+     "tr": "Yaklaşık 2–3 cm, dakikada 60",
+     "en": "About 2–3 cm, 60 per minute",
+     "de": "Etwa 2–3 cm, 60 pro Minute"
+    },
+    {
+     "tr": "Yaklaşık 5–6 cm, dakikada 100–120",
+     "en": "About 5–6 cm, 100–120 per minute",
+     "de": "Etwa 5–6 cm, 100–120 pro Minute"
+    },
+    {
+     "tr": "Yaklaşık 10 cm, dakikada 200",
+     "en": "About 10 cm, 200 per minute",
+     "de": "Etwa 10 cm, 200 pro Minute"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Sert ve hızlı bas: yaklaşık 5–6 cm derinlik, dakikada 100–120. Her basıdan sonra göğsün tam yükselmesine izin ver.",
+   "expl_en": "Push hard and fast: about 5–6 cm deep, 100–120 per minute. Let the chest rise fully after each push.",
+   "expl_de": "Fest und schnell drücken: etwa 5–6 cm tief, 100–120 pro Minute. Brustkorb jedes Mal vollständig zurückfedern lassen."
+  },
+  {
+   "id": "burn_cool",
+   "q_tr": "Isıyla oluşan bir yanığı nasıl soğutursunuz?",
+   "q_en": "How do you cool a heat burn?",
+   "q_de": "Wie kühlen Sie eine Verbrennung durch Hitze?",
+   "options": [
+    {
+     "tr": "Buz uygulayarak",
+     "en": "With ice",
+     "de": "Mit Eis"
+    },
+    {
+     "tr": "Tereyağı veya diş macunu sürerek",
+     "en": "By applying butter or toothpaste",
+     "de": "Mit Butter oder Zahnpasta"
+    },
+    {
+     "tr": "20 dakika serin akan suyla",
+     "en": "With cool running water for 20 minutes",
+     "de": "20 Minuten mit kühlem fließendem Wasser"
+    }
+   ],
+   "correct": 2,
+   "expl_tr": "Serin akan su ağrıyı azaltır ve hasarı sınırlar. Buz doku hasarını artırabilir; krem veya yağ sürülmez.",
+   "expl_en": "Cool running water eases pain and limits damage. Ice can harm tissue; do not apply creams or fats.",
+   "expl_de": "Kühles fließendes Wasser lindert Schmerz und begrenzt den Schaden. Eis kann das Gewebe schädigen; keine Cremes oder Fette."
+  },
+  {
+   "id": "tourniquet",
+   "q_tr": "Kol veya bacakta hayatı tehdit eden kanamaya turnike uyguladınız. Sonra ne yaparsınız?",
+   "q_en": "You applied a tourniquet for life-threatening bleeding on an arm or leg. What next?",
+   "q_de": "Sie haben bei lebensbedrohlicher Blutung am Arm oder Bein ein Tourniquet angelegt. Was nun?",
+   "options": [
+    {
+     "tr": "Her 15 dakikada bir gevşetirim",
+     "en": "Loosen it every 15 minutes",
+     "de": "Alle 15 Minuten lockern"
+    },
+    {
+     "tr": "Gevşetmem, saati not eder ve acil yardımı ararım",
+     "en": "Do not loosen it, note the time and call emergency services",
+     "de": "Nicht lösen, Uhrzeit notieren und Notruf wählen"
+    },
+    {
+     "tr": "Kanama durunca çıkarırım",
+     "en": "Remove it once bleeding stops",
+     "de": "Entfernen, sobald die Blutung steht"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Turnike sahada gevşetilmez veya çıkarılmaz; bunu sağlık ekibi yapar. Uygulama saati önemli bir bilgidir.",
+   "expl_en": "A tourniquet is not loosened or removed in the field; medical staff do that. The time applied is key information.",
+   "expl_de": "Ein Tourniquet wird vor Ort nicht gelöst oder entfernt; das übernimmt medizinisches Personal. Die Anlegezeit ist wichtig."
+  },
+  {
+   "id": "bleeding",
+   "q_tr": "Ağır kanayan bir yara kanla ıslanmış bezle kaplandı ama kanama sürüyor. Ne yaparsınız?",
+   "q_en": "A heavily bleeding wound has soaked through its cloth and still bleeds. What do you do?",
+   "q_de": "Eine stark blutende Wunde hat das Tuch durchtränkt und blutet weiter. Was tun Sie?",
+   "options": [
+    {
+     "tr": "Islak bezi çıkarıp yenisini koyarım",
+     "en": "Remove the soaked cloth and put on a new one",
+     "de": "Das durchtränkte Tuch entfernen und ein neues auflegen"
+    },
+    {
+     "tr": "Üstüne yeni bez koyar ve daha sıkı bastırırım",
+     "en": "Add more cloth on top and press harder",
+     "de": "Weiteres Material darauflegen und stärker drücken"
+    },
+    {
+     "tr": "Kanamayı kendiliğinden durmasını beklerim",
+     "en": "Wait for it to stop on its own",
+     "de": "Abwarten, bis es von selbst aufhört"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Islanan katmanlar çıkarılmaz; çıkarmak pıhtıyı bozar. Üstüne ekleyip baskıyı sürdür.",
+   "expl_en": "Do not remove soaked layers; that disturbs clotting. Add on top and keep pressing.",
+   "expl_de": "Durchtränkte Lagen nicht entfernen; das stört die Gerinnung. Darauf ergänzen und weiter drücken."
+  },
+  {
+   "id": "poison",
+   "q_tr": "Bilinci açık biri zehirli bir madde yuttu. Doğru yaklaşım hangisidir?",
+   "q_en": "A conscious person has swallowed a poisonous substance. What is right?",
+   "q_de": "Eine Person bei Bewusstsein hat etwas Giftiges geschluckt. Was ist richtig?",
+   "options": [
+    {
+     "tr": "Kusturmaya çalışırım",
+     "en": "Try to make them vomit",
+     "de": "Erbrechen auslösen"
+    },
+    {
+     "tr": "Süt içiririm",
+     "en": "Give milk",
+     "de": "Milch geben"
+    },
+    {
+     "tr": "Zehir danışma merkezini veya acil yardımı ararım, kusturmam",
+     "en": "Call a poison centre or emergency services and do not make them vomit",
+     "de": "Giftnotruf oder Notruf anrufen, nicht erbrechen lassen"
+    }
+   ],
+   "correct": 2,
+   "expl_tr": "Kusturmak yemek borusuna ikinci bir zarar verebilir. Yiyecek veya içecek, ancak zehir merkezi söylerse verilir.",
+   "expl_en": "Vomiting can cause a second injury to the gullet. Food or drink only if the poison centre says so.",
+   "expl_de": "Erbrechen kann die Speiseröhre zusätzlich schädigen. Essen oder Trinken nur auf Anweisung des Giftnotrufs."
+  },
+  {
+   "id": "choking_adult",
+   "q_tr": "Bir yetişkin boğuluyor; öksüremiyor, konuşamıyor, nefes alamıyor. İlk adım?",
+   "q_en": "An adult is choking: cannot cough, speak or breathe. First step?",
+   "q_de": "Ein Erwachsener verschluckt sich: kann nicht husten, sprechen oder atmen. Erster Schritt?",
+   "options": [
+    {
+     "tr": "Kişiyi öne eğip kürek kemikleri arasına en fazla 5 sert vuruş",
+     "en": "Lean them forward and give up to 5 firm back blows between the shoulder blades",
+     "de": "Nach vorn beugen und bis zu 5 kräftige Schläge zwischen die Schulterblätter geben"
+    },
+    {
+     "tr": "Su içirmek",
+     "en": "Give water to drink",
+     "de": "Wasser zu trinken geben"
+    },
+    {
+     "tr": "Parmakla ağzını karıştırmak",
+     "en": "Sweep the mouth blindly with a finger",
+     "de": "Mit dem Finger blind im Mund wischen"
+    }
+   ],
+   "correct": 0,
+   "expl_tr": "Sırt vuruşları işe yaramazsa karın itme ile dönüşümlü sürdür. Kişi tepkisizleşirse kalp masajına geç.",
+   "expl_en": "If back blows fail, alternate with abdominal thrusts. If the person becomes unresponsive, start CPR.",
+   "expl_de": "Helfen die Schläge nicht, wechseln Sie mit Oberbauchkompressionen ab. Wird die Person reaktionslos, beginnen Sie mit der Herzdruckmassage."
+  },
+  {
+   "id": "choking_infant",
+   "q_tr": "1 yaşın altındaki bir bebek boğuluyorsa hangisi doğrudur?",
+   "q_en": "For a choking infant under 1 year, which is correct?",
+   "q_de": "Welche Aussage gilt für ein verschlucktes Baby unter 1 Jahr?",
+   "options": [
+    {
+     "tr": "Karın itme uygulanır",
+     "en": "Give abdominal thrusts",
+     "de": "Oberbauchkompressionen geben"
+    },
+    {
+     "tr": "5 sırt vuruşu ve iki parmakla 5 göğüs itme; karın itme yapılmaz",
+     "en": "5 back blows and 5 two-finger chest thrusts; never abdominal thrusts",
+     "de": "5 Rückenschläge und 5 Brustkompressionen mit zwei Fingern; nie Oberbauchkompressionen"
+    },
+    {
+     "tr": "Başı aşağı sallarım",
+     "en": "Shake the baby upside down",
+     "de": "Das Baby kopfüber schütteln"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Bebeklerde karın itme iç organlara zarar verebilir; sırt vuruşu ve göğüs itme kullanılır.",
+   "expl_en": "Abdominal thrusts can injure an infant's organs; back blows and chest thrusts are used.",
+   "expl_de": "Oberbauchkompressionen können Organe des Babys verletzen; es werden Rückenschläge und Brustkompressionen genutzt."
+  },
+  {
+   "id": "stroke",
+   "q_tr": "Biri gülümserken bir yanı düşüyor ve bir kolu aşağı kayıyor. Ne yaparsınız?",
+   "q_en": "Someone's smile droops on one side and one arm drifts down. What do you do?",
+   "q_de": "Das Lächeln einer Person hängt einseitig und ein Arm sinkt ab. Was tun Sie?",
+   "options": [
+    {
+     "tr": "Hemen acil yardımı arar, belirtilerin başlama saatini not ederim",
+     "en": "Call emergency services at once and note when symptoms started",
+     "de": "Sofort den Notruf wählen und notieren, wann die Beschwerden begannen"
+    },
+    {
+     "tr": "Aspirin verip beklerim",
+     "en": "Give aspirin and wait",
+     "de": "Aspirin geben und abwarten"
+    },
+    {
+     "tr": "Uyuyup geçmesini beklerim",
+     "en": "Let them sleep it off",
+     "de": "Ausschlafen lassen"
+    }
+   ],
+   "correct": 0,
+   "expl_tr": "Bunlar inme belirtileridir; zaman kritik. İnmede aspirin dahil ilaç, yiyecek ve içecek verilmez.",
+   "expl_en": "These are stroke signs and time is critical. Do not give any medicine, food or drink, including aspirin.",
+   "expl_de": "Das sind Schlaganfall-Zeichen, Zeit ist kritisch. Geben Sie keine Medikamente, kein Essen oder Trinken, auch kein Aspirin."
+  },
+  {
+   "id": "seizure",
+   "q_tr": "Birinde nöbet başladı. Hangisi doğrudur?",
+   "q_en": "Someone is having a seizure. Which is right?",
+   "q_de": "Jemand hat einen Krampfanfall. Was ist richtig?",
+   "options": [
+    {
+     "tr": "Ağzına kaşık veya bez koyarım",
+     "en": "Put a spoon or cloth in the mouth",
+     "de": "Löffel oder Tuch in den Mund legen"
+    },
+    {
+     "tr": "Sert cisimleri uzaklaştırır, başının altına yumuşak bir şey koyar, süreyi not ederim",
+     "en": "Move hard objects away, place something soft under the head and note the time",
+     "de": "Harte Gegenstände entfernen, etwas Weiches unter den Kopf legen und die Zeit notieren"
+    },
+    {
+     "tr": "Kolunu bacağını sıkıca tutarım",
+     "en": "Hold the limbs down firmly",
+     "de": "Arme und Beine festhalten"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Nöbet sırasında kişi tutulmaz ve ağzına bir şey konmaz. 5 dakikadan uzun sürerse acil yardım çağrılır.",
+   "expl_en": "Do not restrain the person or put anything in the mouth. Call emergency services if it lasts over 5 minutes.",
+   "expl_de": "Person nicht festhalten und nichts in den Mund legen. Dauert es über 5 Minuten, den Notruf wählen."
+  },
+  {
+   "id": "anaphylaxis",
+   "q_tr": "Arı sokması sonrası dudakları şişen, nefesi daralan kişide adrenalin kalemi var. Ne yaparsınız?",
+   "q_en": "After a sting, someone's lips swell and breathing is hard; they have an adrenaline auto-injector. What do you do?",
+   "q_de": "Nach einem Stich schwellen die Lippen, die Atmung ist erschwert; die Person hat einen Adrenalin-Autoinjektor. Was tun Sie?",
+   "options": [
+    {
+     "tr": "Kalemi uyluğun dış orta kısmına uygular ve acil yardımı ararım",
+     "en": "Use it on the outer middle thigh and call emergency services",
+     "de": "Am äußeren mittleren Oberschenkel anwenden und den Notruf wählen"
+    },
+    {
+     "tr": "Düzelirse hastaneye gerek yok",
+     "en": "If they improve, no hospital is needed",
+     "de": "Bei Besserung ist kein Krankenhaus nötig"
+    },
+    {
+     "tr": "Önce 1 saat izlerim",
+     "en": "Watch for an hour first",
+     "de": "Erst eine Stunde beobachten"
+    }
+   ],
+   "correct": 0,
+   "expl_tr": "Gecikmeden uygula. Düzelse bile belirtiler geri dönebilir; hastaneye gitmek gerekir.",
+   "expl_en": "Use it without delay. Even if they improve, symptoms can return; hospital care is needed.",
+   "expl_de": "Ohne Verzögerung anwenden. Auch bei Besserung können die Beschwerden zurückkehren; Krankenhaus ist nötig."
+  },
+  {
+   "id": "shock",
+   "q_tr": "Şok belirtileri (soluk, soğuk, nemli cilt, hızlı zayıf nabız) gösteren kişiye ne yapılır?",
+   "q_en": "What do you do for someone showing shock (pale, cold, clammy skin, fast weak pulse)?",
+   "q_de": "Was tun Sie bei Schockzeichen (blasse, kalte, feuchte Haut, schneller schwacher Puls)?",
+   "options": [
+    {
+     "tr": "Acil yardımı arar, yatırır, sıcak tutar; yiyecek ve içecek vermem",
+     "en": "Call emergency services, lay them down, keep them warm; give no food or drink",
+     "de": "Notruf wählen, hinlegen, warmhalten; nichts zu essen oder trinken geben"
+    },
+    {
+     "tr": "Ayağa kaldırıp yürütürüm",
+     "en": "Make them stand up and walk",
+     "de": "Aufstehen und gehen lassen"
+    },
+    {
+     "tr": "Sıcak bir içecek içiririm",
+     "en": "Give a hot drink",
+     "de": "Ein heißes Getränk geben"
+    }
+   ],
+   "correct": 0,
+   "expl_tr": "Şokta yiyecek ve içecek verilmez; ameliyat gerekebilir ve bilinç bozulursa tehlikelidir. Nedeni (örneğin kanamayı) tedavi et.",
+   "expl_en": "Give no food or drink in shock; surgery may be needed and it is dangerous if consciousness drops. Treat the cause, such as bleeding.",
+   "expl_de": "Bei Schock nichts zu essen oder trinken geben; eine Operation kann nötig sein und es ist gefährlich, wenn das Bewusstsein sinkt. Ursache behandeln, z. B. Blutung stillen."
+  },
+  {
+   "id": "fracture_open",
+   "q_tr": "Kemik deriden dışarı çıkmış (açık kırık). Doğru olan?",
+   "q_en": "A bone is sticking out through the skin (open fracture). What is right?",
+   "q_de": "Ein Knochen ragt aus der Haut (offener Bruch). Was ist richtig?",
+   "options": [
+    {
+     "tr": "Kemiği geri iterim",
+     "en": "Push the bone back in",
+     "de": "Den Knochen zurückschieben"
+    },
+    {
+     "tr": "Acil yardımı arar, yarayı temiz bir sargıyla örter, kemiğin çevresine hafifçe bastırırım",
+     "en": "Call emergency services, cover the wound with a clean dressing and press gently around the bone",
+     "de": "Notruf wählen, Wunde sauber abdecken und sanft um den Knochen drücken"
+    },
+    {
+     "tr": "Uzvu düzeltmeye çalışırım",
+     "en": "Try to straighten the limb",
+     "de": "Das Glied geradezurichten versuchen"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Kemiği itmek veya uzvu düzeltmek hasarı artırır. Kanamayı kemiğin kendisine değil çevresine baskı yaparak kontrol et.",
+   "expl_en": "Pushing the bone or straightening the limb increases damage. Control bleeding by pressing around, not on, the bone.",
+   "expl_de": "Den Knochen zurückzuschieben oder zu strecken vergrößert den Schaden. Blutung durch Druck um, nicht auf den Knochen stillen."
+  },
+  {
+   "id": "earthquake",
+   "q_tr": "Binanın içindeyken deprem başladı. Ne yaparsınız?",
+   "q_en": "An earthquake starts while you are inside a building. What do you do?",
+   "q_de": "Ein Erdbeben beginnt, während Sie im Gebäude sind. Was tun Sie?",
+   "options": [
+    {
+     "tr": "Asansöre koşarım",
+     "en": "Run to the elevator",
+     "de": "Zum Aufzug rennen"
+    },
+    {
+     "tr": "ÇÖK – KAPAN – TUTUN: yere çöker, başımı korur, sağlam bir şeye tutunurum",
+     "en": "DROP – COVER – HOLD ON: get down, protect my head, hold on to something sturdy",
+     "de": "FALLEN – DECKUNG – FESTHALTEN: hinlegen, Kopf schützen, an etwas Stabilem festhalten"
+    },
+    {
+     "tr": "Pencerenin yanında beklerim",
+     "en": "Wait next to a window",
+     "de": "Neben dem Fenster warten"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Sarsıntı sırasında hareket etmek düşme riskini artırır. Pencerelerden ve devrilebilecek eşyalardan uzak dur; asansör kullanma.",
+   "expl_en": "Moving during shaking raises the risk of falling. Stay away from windows and furniture that can topple; do not use elevators.",
+   "expl_de": "Bewegen während des Bebens erhöht die Sturzgefahr. Halten Sie Abstand zu Fenstern und umstürzenden Möbeln; keinen Aufzug benutzen."
+  },
+  {
+   "id": "chem_burn",
+   "q_tr": "Kuru bir kimyasal toz cildi yaktı. İlk adım?",
+   "q_en": "A dry chemical powder has burned the skin. First step?",
+   "q_de": "Ein trockenes chemisches Pulver hat die Haut verätzt. Erster Schritt?",
+   "options": [
+    {
+     "tr": "Tozu önce silkeleyip uzaklaştırır, sonra bol suyla en az 20 dakika yıkarım",
+     "en": "Brush off the powder first, then rinse with plenty of water for at least 20 minutes",
+     "de": "Das Pulver zuerst abstreifen, dann mindestens 20 Minuten mit viel Wasser spülen"
+    },
+    {
+     "tr": "Hemen üstüne bol su dökerim, silkelemem",
+     "en": "Pour water on it straight away without brushing",
+     "de": "Sofort Wasser darüber gießen, nicht abstreifen"
+    },
+    {
+     "tr": "Kremle kaplarım",
+     "en": "Cover it with cream",
+     "de": "Mit Creme bedecken"
+    }
+   ],
+   "correct": 0,
+   "expl_tr": "Kuru toz suyla temas edince bazen daha fazla etki yapabilir; önce silkele, sonra uzun süre yıka.",
+   "expl_en": "Dry powder can sometimes react more when wet; brush it off first, then rinse for a long time.",
+   "expl_de": "Trockenes Pulver kann mit Wasser stärker wirken; zuerst abstreifen, dann lange spülen."
+  },
+  {
+   "id": "flood_drive",
+   "q_tr": "Sel suyuyla kaplı bir yoldan araçla geçmek neden tehlikelidir?",
+   "q_en": "Why is driving through a flooded road dangerous?",
+   "q_de": "Warum ist es gefährlich, durch eine überflutete Straße zu fahren?",
+   "options": [
+    {
+     "tr": "Yalnızca aracın boyası zarar görür",
+     "en": "Only the paint gets damaged",
+     "de": "Nur der Lack leidet"
+    },
+    {
+     "tr": "Yaklaşık 30 cm su bir aracı sürükleyebilir",
+     "en": "About 30 cm of water can carry a car away",
+     "de": "Etwa 30 cm Wasser können ein Auto wegtragen"
+    },
+    {
+     "tr": "Tehlikeli değildir, yavaş gidilirse",
+     "en": "It is not dangerous if you drive slowly",
+     "de": "Es ist bei langsamer Fahrt ungefährlich"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Su derinliği ve yolun durumu görünmez. Sel suyuyla kaplı yola girme, başka bir güzergâh seç.",
+   "expl_en": "Depth and road condition are hidden. Do not enter flooded roads; choose another route.",
+   "expl_de": "Tiefe und Straßenzustand sind nicht sichtbar. Fahren Sie nicht in überflutete Straßen; wählen Sie eine andere Route."
+  },
+  {
+   "id": "frostbite",
+   "q_tr": "Donmuş (soğuktan beyazlaşmış) cildi nasıl ısıtırsınız?",
+   "q_en": "How do you warm frostbitten skin?",
+   "q_de": "Wie wärmen Sie erfrorene Haut?",
+   "options": [
+    {
+     "tr": "Kuvvetle ovarım",
+     "en": "Rub it hard",
+     "de": "Kräftig reiben"
+    },
+    {
+     "tr": "Ilık (sıcak değil) suyla yavaşça; yeniden donma riski varsa ısıtmam",
+     "en": "Slowly in lukewarm (not hot) water; not if it may refreeze",
+     "de": "Langsam in lauwarmem (nicht heißem) Wasser; nicht, wenn es wieder gefrieren kann"
+    },
+    {
+     "tr": "Ateşe yakın tutarım",
+     "en": "Hold it close to a fire",
+     "de": "Nah ans Feuer halten"
+    }
+   ],
+   "correct": 1,
+   "expl_tr": "Ovmak ve aşırı sıcak doku hasarını artırır. Yeniden donma riski varsa ısıtmak daha kötüsüne yol açar.",
+   "expl_en": "Rubbing and strong heat damage tissue. Warming skin that may refreeze makes things worse.",
+   "expl_de": "Reiben und starke Hitze schädigen das Gewebe. Aufwärmen bei Wiedergefrierrisiko verschlimmert es."
+  }
+ ]
+}

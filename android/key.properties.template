@@ -1,0 +1,7 @@
+# Bu dosyayı kopyala -> key.properties olarak kaydet (android/ klasörüne)
+# key.properties .gitignore'a eklenmiş olmalı — asla commit etme!
+
+storePassword=<keystore_sifreni_gir>
+keyPassword=<key_sifreni_gir>
+keyAlias=siginak
+storeFile=../siginak-release.jks

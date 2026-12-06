@@ -1,0 +1,223 @@
+{
+  "regions": [
+    {
+      "region_tr": "Türkiye",
+      "region_en": "Turkey",
+      "region_de": "Türkei",
+      "contacts": [
+        {
+          "name_tr": "Acil Yardım",
+          "name_en": "Emergency Help",
+          "name_de": "Notruf",
+          "number": "112",
+          "description_tr": "Polis, itfaiye, ambulans, AFAD, jandarma, sahil güvenlik — hepsi tek numarada",
+          "description_en": "Police, fire, ambulance, disaster management, gendarmerie, coast guard — all on one number",
+          "description_de": "Polizei, Feuerwehr, Rettung, Katastrophenschutz, Gendarmerie, Küstenwache — alles unter einer Nummer"
+        },
+        {
+          "name_tr": "Polis İmdat",
+          "name_en": "Police",
+          "name_de": "Polizei",
+          "number": "155",
+          "description_tr": "Polis acil hattı Eski hat; 112'de birleştirildi, hâlâ çalışabilir ama 112'yi aramanız önerilir.",
+          "description_en": "Police emergency line Older line; merged into 112 and may still work, but calling 112 is recommended.",
+          "description_de": "Polizei-Notruf Ältere Nummer; in 112 zusammengeführt und evtl. noch erreichbar, empfohlen wird 112."
+        },
+        {
+          "name_tr": "İtfaiye",
+          "name_en": "Fire Department",
+          "name_de": "Feuerwehr",
+          "number": "110",
+          "description_tr": "Yangın ve kurtarma Eski hat; 112'de birleştirildi, hâlâ çalışabilir ama 112'yi aramanız önerilir.",
+          "description_en": "Fire and rescue Older line; merged into 112 and may still work, but calling 112 is recommended.",
+          "description_de": "Feuer und Rettung Ältere Nummer; in 112 zusammengeführt und evtl. noch erreichbar, empfohlen wird 112."
+        },
+        {
+          "name_tr": "Ambulans",
+          "name_en": "Ambulance",
+          "name_de": "Rettungsdienst",
+          "number": "112",
+          "description_tr": "Medikal acil yardım",
+          "description_en": "Medical emergency help",
+          "description_de": "Medizinische Notfallhilfe"
+        },
+        {
+          "name_tr": "AFAD",
+          "name_en": "AFAD (Disaster Management)",
+          "name_de": "AFAD (Katastrophenschutz)",
+          "number": "122",
+          "description_tr": "Afet ve Acil Durum Yönetimi Eski hat; 112'de birleştirildi, hâlâ çalışabilir ama 112'yi aramanız önerilir.",
+          "description_en": "Disaster and Emergency Management Authority Older line; merged into 112 and may still work, but calling 112 is recommended.",
+          "description_de": "Behörde für Katastrophen- und Notfallmanagement Ältere Nummer; in 112 zusammengeführt und evtl. noch erreichbar, empfohlen wird 112."
+        },
+        {
+          "name_tr": "Jandarma",
+          "name_en": "Gendarmerie",
+          "name_de": "Gendarmerie",
+          "number": "156",
+          "description_tr": "Kırsal bölge güvenlik hattı Eski hat; 112'de birleştirildi, hâlâ çalışabilir ama 112'yi aramanız önerilir.",
+          "description_en": "Rural area security line Older line; merged into 112 and may still work, but calling 112 is recommended.",
+          "description_de": "Sicherheitslinie für ländliche Gebiete Ältere Nummer; in 112 zusammengeführt und evtl. noch erreichbar, empfohlen wird 112."
+        },
+        {
+          "name_tr": "SAR Deniz",
+          "name_en": "Coast Guard SAR",
+          "name_de": "Küstenwache SAR",
+          "number": "158",
+          "description_tr": "Sahil Güvenlik — deniz arama kurtarma Eski hat; 112'de birleştirildi, hâlâ çalışabilir ama 112'yi aramanız önerilir.",
+          "description_en": "Coast Guard — sea search and rescue Older line; merged into 112 and may still work, but calling 112 is recommended.",
+          "description_de": "Küstenwache — Seenotrettung Ältere Nummer; in 112 zusammengeführt und evtl. noch erreichbar, empfohlen wird 112."
+        },
+        {
+          "name_tr": "Doğal Gaz Acil",
+          "name_en": "Natural Gas Emergency",
+          "name_de": "Erdgas-Notfall",
+          "number": "187",
+          "description_tr": "Doğalgaz kaçağı ve acil durumlar",
+          "description_en": "Gas leaks and emergencies",
+          "description_de": "Gasleckagen und Notfälle"
+        },
+        {
+          "name_tr": "Zehir Danışma Merkezi",
+          "name_en": "Poison Control Line",
+          "name_de": "Gift-Notruf",
+          "number": "114",
+          "description_tr": "Ulusal Zehir Danışma Merkezi, 7/24 ücretsiz",
+          "description_en": "National Poison Control Centre, 24/7, free",
+          "description_de": "Nationale Giftnotrufzentrale, rund um die Uhr, kostenlos"
+        }
+      ]
+    },
+    {
+      "region_tr": "Avrupa (Genel)",
+      "region_en": "Europe (General)",
+      "region_de": "Europa (Allgemein)",
+      "contacts": [
+        {
+          "name_tr": "Avrupa Acil",
+          "name_en": "European Emergency",
+          "name_de": "Europäischer Notruf",
+          "number": "112",
+          "description_tr": "Tüm AB ülkelerinde geçerli tek acil numara",
+          "description_en": "Single emergency number valid in all EU countries",
+          "description_de": "Einheitliche Notrufnummer in allen EU-Ländern"
+        },
+        {
+          "name_tr": "Almanya Polis",
+          "name_en": "Germany Police",
+          "name_de": "Deutschland Polizei",
+          "number": "110",
+          "description_tr": "Almanya polisi",
+          "description_en": "German police",
+          "description_de": "Deutsche Polizei"
+        },
+        {
+          "name_tr": "Almanya İtfaiye/Ambulans",
+          "name_en": "Germany Fire/Ambulance",
+          "name_de": "Deutschland Feuerwehr/Rettung",
+          "number": "112",
+          "description_tr": "Almanya acil servis",
+          "description_en": "German emergency services",
+          "description_de": "Deutsche Notdienste"
+        },
+        {
+          "name_tr": "Fransa Polis",
+          "name_en": "France Police",
+          "name_de": "Frankreich Polizei",
+          "number": "17",
+          "description_tr": "Fransa polisi",
+          "description_en": "French police",
+          "description_de": "Französische Polizei"
+        },
+        {
+          "name_tr": "Fransa SAMU",
+          "name_en": "France SAMU",
+          "name_de": "Frankreich SAMU",
+          "number": "15",
+          "description_tr": "Fransa tıbbi acil hattı",
+          "description_en": "France medical emergency",
+          "description_de": "Französischer medizinischer Notdienst"
+        },
+        {
+          "name_tr": "İngiltere Acil",
+          "name_en": "UK Emergency",
+          "name_de": "Großbritannien Notruf",
+          "number": "999",
+          "description_tr": "İngiltere acil servisler",
+          "description_en": "UK emergency services",
+          "description_de": "Britische Notdienste"
+        },
+        {
+          "name_tr": "İspanya Acil",
+          "name_en": "Spain Emergency",
+          "name_de": "Spanien Notruf",
+          "number": "112",
+          "description_tr": "İspanya acil servisler",
+          "description_en": "Spain emergency",
+          "description_de": "Spanischer Notdienst"
+        },
+        {
+          "name_tr": "Almanya Ärztlicher Bereitschaftsdienst",
+          "name_en": "Germany Medical On-Call Service",
+          "name_de": "Ärztlicher Bereitschaftsdienst",
+          "number": "116117",
+          "description_tr": "Almanya: acil olmayan tıbbi yardım (hayati tehlikede 112)",
+          "description_en": "Germany: non-urgent medical help (112 if life is at risk)",
+          "description_de": "Nicht lebensbedrohliche Beschwerden (bei Lebensgefahr 112)"
+        }
+      ]
+    },
+    {
+      "region_tr": "Amerika & Diğer",
+      "region_en": "Americas & Other",
+      "region_de": "Amerika & Andere",
+      "contacts": [
+        {
+          "name_tr": "ABD / Kanada",
+          "name_en": "USA / Canada",
+          "name_de": "USA / Kanada",
+          "number": "911",
+          "description_tr": "Kuzey Amerika acil hattı",
+          "description_en": "North America emergency line",
+          "description_de": "Notrufnummer Nordamerika"
+        },
+        {
+          "name_tr": "Avustralya",
+          "name_en": "Australia",
+          "name_de": "Australien",
+          "number": "000",
+          "description_tr": "Avustralya acil servisler",
+          "description_en": "Australia emergency",
+          "description_de": "Australischer Notdienst"
+        },
+        {
+          "name_tr": "Japonya Polis",
+          "name_en": "Japan Police",
+          "name_de": "Japan Polizei",
+          "number": "110",
+          "description_tr": "Japonya polisi",
+          "description_en": "Japan police",
+          "description_de": "Japanische Polizei"
+        },
+        {
+          "name_tr": "Japonya İtfaiye/Ambulans",
+          "name_en": "Japan Fire/Ambulance",
+          "name_de": "Japan Feuerwehr/Rettung",
+          "number": "119",
+          "description_tr": "Japonya itfaiye ve ambulans",
+          "description_en": "Japan fire & ambulance",
+          "description_de": "Japanische Feuerwehr & Rettung"
+        },
+        {
+          "name_tr": "ABD Zehir Danışma",
+          "name_en": "USA Poison Control",
+          "name_de": "USA Giftnotruf",
+          "number": "1-800-222-1222",
+          "description_tr": "ABD: ulusal zehir danışma hattı, 7/24",
+          "description_en": "USA: national poison control line, 24/7",
+          "description_de": "USA: nationale Giftnotrufnummer, rund um die Uhr"
+        }
+      ]
+    }
+  ]
+}

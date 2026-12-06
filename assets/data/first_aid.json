@@ -1,0 +1,663 @@
+{
+  "categories": [
+    {
+      "id": "unconscious",
+      "title_tr": "Bilinçsiz Kişi",
+      "title_en": "Unconscious Person",
+      "title_de": "Bewusstlose Person",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Ortamın hem sizin hem kişi için güvenli olduğunu kontrol edin.",
+          "instruction_en": "Check that the area is safe for you and for the person.",
+          "instruction_de": "Prüfen Sie, ob die Umgebung für Sie und die Person sicher ist.",
+          "options": [
+            {
+              "text_tr": "Evet",
+              "text_en": "Yes",
+              "text_de": "Ja",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Hayır",
+              "text_en": "No",
+              "text_de": "Nein",
+              "nextStep": -1,
+              "action": "stay_away"
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Omuzlarından hafifçe sarsın ve yüksek sesle seslenin. Yanıt veriyor mu?",
+          "instruction_en": "Gently shake the shoulders and shout. Does the person respond?",
+          "instruction_de": "Schütteln Sie die Schultern sanft und rufen Sie laut. Reagiert die Person?",
+          "options": [
+            {
+              "text_tr": "Yanıt veriyor",
+              "text_en": "Responds",
+              "text_de": "Reagiert",
+              "nextStep": 2
+            },
+            {
+              "text_tr": "Yanıt yok",
+              "text_en": "No response",
+              "text_de": "Keine Reaktion",
+              "nextStep": 3
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Kişi kısa süre bile bilincini kaybettiyse veya kendini iyi hissetmiyorsa acil yardımı arayın (112 / 911). Kişiyi iyileşme (yan yatış) pozisyonuna alın. Yardım gelene kadar nefesini kontrol etmeye devam edin.",
+          "instruction_en": "If the person lost consciousness even briefly or feels unwell, call emergency services (112 / 911). Place the person in the recovery position. Keep checking breathing until help arrives.",
+          "instruction_de": "Wenn die Person auch nur kurz bewusstlos war oder sich unwohl fühlt, rufen Sie den Notruf (112 / 911) an. Bringen Sie die Person in die stabile Seitenlage. Prüfen Sie die Atmung, bis Hilfe eintrifft.",
+          "options": []
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Yardım için bağırın ve acil yardımı arayın (112 / 911) ya da birine aratın. Telefonu hoparlöre alın. Başı geriye, çeneyi yukarı kaldırarak hava yolunu açın. En fazla 10 saniye boyunca normal nefes olup olmadığına bakın, dinleyin, hissedin.",
+          "instruction_en": "Shout for help and call emergency services (112 / 911) or have someone call. Put the phone on speaker. Open the airway by tilting the head back and lifting the chin. Look, listen and feel for normal breathing for up to 10 seconds.",
+          "instruction_de": "Rufen Sie laut um Hilfe und wählen Sie den Notruf (112 / 911) oder lassen Sie wählen. Stellen Sie das Telefon auf Lautsprecher. Öffnen Sie die Atemwege: Kopf zurückneigen, Kinn anheben. Prüfen Sie bis zu 10 Sekunden auf normale Atmung: sehen, hören, fühlen.",
+          "options": [
+            {
+              "text_tr": "Normal nefes alıyor",
+              "text_en": "Breathing normally",
+              "text_de": "Atmet normal",
+              "nextStep": 2
+            },
+            {
+              "text_tr": "Nefes yok veya sadece hırıltı",
+              "text_en": "Not breathing or only gasping",
+              "text_de": "Keine oder nur schnappende Atmung",
+              "nextStep": 4
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "instruction_tr": "Kalp masajına başlayın: göğsün ortasına sert ve hızlı bastırın, yaklaşık 5–6 cm derinlik, dakikada 100–120. Her basıdan sonra göğsün tamamen yükselmesine izin verin. Eğitimliyseniz ve istekliyseniz her 30 basıdan sonra 2 suni solunum verin. Aksi halde yalnızca göğüs basısı yapın. Otomatik defibrilatör (AED) varsa açın ve sesli talimatları izleyin. Sağlık ekibi devralana, kişi normal nefes alana veya siz tükenene kadar durmayın.",
+          "instruction_en": "Start CPR: push hard and fast in the centre of the chest, about 5–6 cm deep, 100–120 per minute. Let the chest rise fully after each push. If you are trained and willing, give 2 rescue breaths after every 30 compressions. Otherwise do compressions only. If an AED is available, switch it on and follow its voice prompts. Do not stop until professionals take over, the person breathes normally, or you are exhausted.",
+          "instruction_de": "Beginnen Sie die Herzdruckmassage: fest und schnell in der Brustmitte drücken, etwa 5–6 cm tief, 100–120 pro Minute. Lassen Sie den Brustkorb nach jeder Kompression vollständig zurückfedern. Wenn Sie geübt und bereit sind, geben Sie nach 30 Kompressionen 2 Beatmungen. Sonst nur Herzdruckmassage. Ist ein AED verfügbar, schalten Sie ihn ein und folgen Sie den Sprachanweisungen. Hören Sie nicht auf, bis der Rettungsdienst übernimmt, die Person normal atmet oder Sie erschöpft sind.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "bleeding",
+      "title_tr": "Ağır Kanama",
+      "title_en": "Severe Bleeding",
+      "title_de": "Starke Blutung",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Kanama ağırsa acil yardımı arayın. Yarayı temiz bir bezle veya elinizle sıkıca bastırın. Bastırmayı bırakmadan sürdürün.",
+          "instruction_en": "If bleeding is heavy, call emergency services. Press firmly on the wound with a clean cloth or your hand. Keep pressing without letting go.",
+          "instruction_de": "Bei starker Blutung rufen Sie den Notruf an. Drücken Sie mit einem sauberen Tuch oder der Hand fest auf die Wunde. Drücken Sie ohne Unterbrechung weiter.",
+          "options": [
+            {
+              "text_tr": "Kanama durdu",
+              "text_en": "Bleeding controlled",
+              "text_de": "Blutung gestillt",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Kanama sürüyor",
+              "text_en": "Bleeding continues",
+              "text_de": "Blutung hält an",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Pedin üzerinden sıkı bir bandaj sarın. Kişiyi dinlendirin. Kırık şüphesi yoksa yaralı uzvu yukarıda tutun. Şok belirtilerini izleyin.",
+          "instruction_en": "Bandage firmly over the pad. Keep the person resting. Raise the injured limb if no fracture is suspected. Watch for signs of shock.",
+          "instruction_de": "Legen Sie einen festen Verband über die Wundauflage. Lassen Sie die Person ruhen. Halten Sie das verletzte Glied hoch, wenn kein Bruch vermutet wird. Achten Sie auf Schockzeichen.",
+          "options": []
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Üstüne daha fazla bez koyun ve daha sıkı bastırın. Kanla ıslanan katmanları çıkarmayın. Kol veya bacaktaki kanama hayatı tehdit ediyorsa turnike gerekebilir.",
+          "instruction_en": "Add more cloth on top and press harder. Do not remove soaked layers. If the bleeding is on an arm or leg and threatens life, a tourniquet may be needed.",
+          "instruction_de": "Legen Sie weiteres Material darüber und drücken Sie stärker. Entfernen Sie durchtränkte Lagen nicht. Bei lebensbedrohlicher Blutung an Arm oder Bein kann ein Tourniquet nötig sein.",
+          "options": [
+            {
+              "text_tr": "Hâlâ ağır kanıyor",
+              "text_en": "Still bleeding heavily",
+              "text_de": "Blutet weiter stark",
+              "nextStep": 3
+            },
+            {
+              "text_tr": "Kanama azalıyor",
+              "text_en": "Bleeding slowing",
+              "text_de": "Blutung lässt nach",
+              "nextStep": 1
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Turnikeyi yalnızca kol veya bacaktaki hayatı tehdit eden kanamada kullanın. Yaranın 5–7 cm üstüne koyun, asla eklem üzerine koymayın ve kanama durana kadar sıkın. Saati not edin. Turnikeyi GEVŞETMEYİN ve çıkarmayın; bunu sağlık ekibi yapar. Yardım gelene kadar yaraya baskıyı sürdürün.",
+          "instruction_en": "Use a tourniquet only for life-threatening bleeding from an arm or leg. Place it 5–7 cm above the wound, never over a joint, and tighten until the bleeding stops. Note the time. Do NOT loosen or remove it; medical staff will do that. Keep pressing on the wound until help arrives.",
+          "instruction_de": "Verwenden Sie ein Tourniquet nur bei lebensbedrohlicher Blutung an Arm oder Bein. Legen Sie es 5–7 cm oberhalb der Wunde an, nie über einem Gelenk, und ziehen Sie es an, bis die Blutung steht. Notieren Sie die Uhrzeit. Lösen oder entfernen Sie es NICHT; das übernimmt medizinisches Personal. Drücken Sie weiter auf die Wunde, bis Hilfe eintrifft.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "burns",
+      "title_tr": "Yanıklar",
+      "title_en": "Burns",
+      "title_de": "Verbrennungen",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Isı kaynağından uzaklaşın ve kişiyi tehlikeden çıkarın. Yanık neyle oldu?",
+          "instruction_en": "Move away from the source of heat and take the person out of danger. What caused the burn?",
+          "instruction_de": "Entfernen Sie sich von der Hitzequelle und bringen Sie die Person aus der Gefahr. Was hat die Verbrennung verursacht?",
+          "options": [
+            {
+              "text_tr": "Isı (ateş/sıcak sıvı)",
+              "text_en": "Heat (fire / hot liquid)",
+              "text_de": "Hitze (Feuer / heiße Flüssigkeit)",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Kimyasal",
+              "text_en": "Chemical",
+              "text_de": "Chemikalie",
+              "nextStep": 4
+            },
+            {
+              "text_tr": "Elektrik",
+              "text_en": "Electrical",
+              "text_de": "Strom",
+              "nextStep": 5
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Yanığı 20 dakika boyunca serin akan suyla soğutun. Buz veya çok soğuk su kullanmayın.",
+          "instruction_en": "Cool the burn with cool running water for 20 minutes. Do not use ice or very cold water.",
+          "instruction_de": "Kühlen Sie die Verbrennung 20 Minuten lang mit kühlem fließendem Wasser. Verwenden Sie weder Eis noch sehr kaltes Wasser.",
+          "options": [
+            {
+              "text_tr": "Tamam",
+              "text_en": "Done",
+              "text_de": "Erledigt",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Şişmeden önce yanığın yakınındaki yüzük, saat ve gevşek giysileri çıkarın; ciltte yapışık olanlara dokunmayın. Üzerini temiz, tüy bırakmayan bir malzemeyle (streç film veya steril yapışmayan sargı) gevşekçe örtün.",
+          "instruction_en": "Remove rings, watches and loose clothing near the burn before it swells, but leave anything stuck to the skin. Cover loosely with clean non-fluffy material such as cling film or a sterile non-stick dressing.",
+          "instruction_de": "Entfernen Sie Ringe, Uhren und lockere Kleidung in der Nähe, bevor es anschwillt, aber lassen Sie an der Haut Haftendes. Decken Sie die Stelle locker mit sauberem, nicht fusselndem Material ab, zum Beispiel Frischhaltefolie oder einer sterilen, nicht haftenden Kompresse.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 3
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Kabarcıkları patlatmayın. Krem, tereyağı veya diş macunu sürmeyin. Yanık avuç içinden büyükse, derinse, yüz, el, ayak, genital bölge veya eklemdeyse ya da kişi çocuk veya yaşlıysa tıbbi yardım alın. Ağır yanıkta acil yardımı arayın.",
+          "instruction_en": "Do not burst blisters. Do not apply creams, butter or toothpaste. Get medical help if the burn is larger than the person's palm, deep, or on the face, hands, feet, genitals or a joint, or if the person is a child or older adult. Call emergency services for severe burns.",
+          "instruction_de": "Stechen Sie Blasen nicht auf. Tragen Sie keine Cremes, Butter oder Zahnpasta auf. Holen Sie ärztliche Hilfe, wenn die Verbrennung größer als die Handfläche der Person ist, tief ist oder Gesicht, Hände, Füße, Genitalien oder ein Gelenk betrifft, oder wenn die Person ein Kind oder älter ist. Bei schweren Verbrennungen rufen Sie den Notruf an.",
+          "options": []
+        },
+        {
+          "id": 4,
+          "instruction_tr": "Mümkünse eldiven giyin. Kuru tozu önce silkeleyin, sonra bol akan suyla en az 20 dakika yıkayın. Kirlenmiş giysileri çıkarın. Suyun sağlam cilde veya size sıçramasından kaçının. Tıbbi yardım alın.",
+          "instruction_en": "Wear gloves if you can. Brush off dry powder first, then rinse with plenty of running water for at least 20 minutes. Remove contaminated clothing. Avoid splashing water onto unburnt skin or yourself. Get medical help.",
+          "instruction_de": "Tragen Sie wenn möglich Handschuhe. Streifen Sie trockenes Pulver zuerst ab und spülen Sie dann mindestens 20 Minuten mit reichlich fließendem Wasser. Entfernen Sie verschmutzte Kleidung. Vermeiden Sie Spritzer auf unverletzte Haut oder auf sich selbst. Holen Sie ärztliche Hilfe.",
+          "options": []
+        },
+        {
+          "id": 5,
+          "instruction_tr": "Elektrik kesilmeden kişiye DOKUNMAYIN. Güvenliyse akımı kaynağından kapatın. Acil yardımı arayın. Nefesi kontrol edin ve gerekirse kalp masajına başlayın. Temas noktalarındaki yanıkları gevşekçe örtün. Yüksek gerilim hatlarından çok uzak durun.",
+          "instruction_en": "Do NOT touch the person until the power is off. Switch off the power at the source only if it is safe. Call emergency services. Check breathing and start CPR if needed. Cover burns at the contact points loosely. Stay well away from high-voltage lines.",
+          "instruction_de": "Berühren Sie die Person NICHT, bevor der Strom abgeschaltet ist. Schalten Sie den Strom an der Quelle nur ab, wenn es sicher ist. Rufen Sie den Notruf an. Prüfen Sie die Atmung und beginnen Sie bei Bedarf mit der Herzdruckmassage. Decken Sie Verbrennungen an den Kontaktstellen locker ab. Halten Sie großen Abstand zu Hochspannungsleitungen.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "fracture",
+      "title_tr": "Kırık ve Çıkıklar",
+      "title_en": "Fractures & Dislocations",
+      "title_de": "Brüche und Verrenkungen",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Kemik deriden dışarı görünüyor mu veya uzuv belirgin biçimde şekil bozukluğu gösteriyor mu?",
+          "instruction_en": "Is a bone visible through the skin, or is the limb badly deformed?",
+          "instruction_de": "Ist ein Knochen durch die Haut sichtbar oder das Glied stark verformt?",
+          "options": [
+            {
+              "text_tr": "Evet (açık kırık)",
+              "text_en": "Yes (open fracture)",
+              "text_de": "Ja (offener Bruch)",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Hayır (kapalı kırık)",
+              "text_en": "No (closed fracture)",
+              "text_de": "Nein (geschlossener Bruch)",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Acil yardımı arayın. Yarayı temiz bir sargıyla örtün ve kanamayı kemiğin kendisine değil, çevresine hafifçe bastırarak kontrol edin. Kemiği geri itmeyin.",
+          "instruction_en": "Call emergency services. Cover the wound with a clean dressing and control bleeding by pressing gently around, not on, the bone. Do not push the bone back.",
+          "instruction_de": "Rufen Sie den Notruf an. Decken Sie die Wunde mit einem sauberen Verband ab und stillen Sie die Blutung durch sanften Druck um den Knochen, nicht darauf. Schieben Sie den Knochen nicht zurück.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Yaralı bölgeyi hareketsiz tutun. Bulunduğu pozisyonda yastık veya askı ile destekleyin. Kişiyi taşımanız gerekiyorsa ve ağrı yapmadan yapabiliyorsanız yaralanmanın alt ve üstünü kapsayan bir atel kullanın. Uzvu düzeltmeye çalışmayın.",
+          "instruction_en": "Keep the injured part still. Support it in the position found with padding or a sling. If you must move the person and can do so without causing pain, splint above and below the injury. Do not try to straighten the limb.",
+          "instruction_de": "Halten Sie die verletzte Stelle ruhig. Stützen Sie sie in der vorgefundenen Lage mit Polsterung oder Schlinge. Müssen Sie die Person bewegen und können es schmerzfrei tun, schienen Sie oberhalb und unterhalb der Verletzung. Versuchen Sie nicht, das Glied geradezurichten.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 3
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Yaralanmanın ötesinde dolaşımı kontrol edin: sıcaklık, renk, his, nabız. Soğur, solar, morarır veya uyuşursa desteği gevşetin ve acil yardım alın. Ameliyat gerekebileceği için yiyecek veya içecek vermeyin. Boyun, sırt, kalça veya uyluk kırığından şüpheleniyorsanız anlık tehlike yoksa kişiyi hareket ettirmeyin. Tıbbi yardım alın.",
+          "instruction_en": "Check circulation beyond the injury: warmth, colour, feeling, pulse. If it becomes cold, pale, blue or numb, loosen the support and get urgent help. Do not give food or drink in case surgery is needed. If you suspect a neck, back, hip or thigh fracture, do not move the person unless in immediate danger. Get medical help.",
+          "instruction_de": "Prüfen Sie die Durchblutung unterhalb der Verletzung: Wärme, Farbe, Gefühl, Puls. Wird sie kalt, blass, blau oder taub, lockern Sie die Stütze und holen Sie dringend Hilfe. Geben Sie nichts zu essen oder zu trinken, falls eine Operation nötig ist. Bei Verdacht auf Hals-, Rücken-, Hüft- oder Oberschenkelbruch bewegen Sie die Person nur bei unmittelbarer Gefahr. Holen Sie ärztliche Hilfe.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "choking",
+      "title_tr": "Boğulma (Yutma)",
+      "title_en": "Choking",
+      "title_de": "Verschlucken",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Kişi öksürebiliyor, konuşabiliyor veya nefes alabiliyor mu?",
+          "instruction_en": "Can the person cough, speak or breathe?",
+          "instruction_de": "Kann die Person husten, sprechen oder atmen?",
+          "options": [
+            {
+              "text_tr": "Evet (hafif tıkanma)",
+              "text_en": "Yes (mild blockage)",
+              "text_de": "Ja (leichte Verlegung)",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Hayır (ağır tıkanma)",
+              "text_en": "No (severe blockage)",
+              "text_de": "Nein (schwere Verlegung)",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Öksürmeye devam etmesini teşvik edin. Sırtına vurmayın, ağzına parmak sokmayın. Yanında kalın. Öksürük zayıflarsa veya nefes alamazsa ağır tıkanma gibi davranın.",
+          "instruction_en": "Encourage the person to keep coughing. Do not slap the back or put fingers in the mouth. Stay with them. If the cough weakens or they cannot breathe, treat it as a severe blockage.",
+          "instruction_de": "Ermutigen Sie die Person weiterzuhusten. Schlagen Sie nicht auf den Rücken und greifen Sie nicht in den Mund. Bleiben Sie bei ihr. Wird der Husten schwächer oder kann sie nicht atmen, behandeln Sie es als schwere Verlegung.",
+          "options": [
+            {
+              "text_tr": "Ağırlaştı",
+              "text_en": "It becomes severe",
+              "text_de": "Es wird schwer",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Nefes alamıyorsa acil yardımı arayın veya aratın. Kişiyi öne eğin ve elinizin tabanıyla kürek kemikleri arasına en fazla 5 sert vuruş yapın.",
+          "instruction_en": "If the person cannot breathe, call or have someone call emergency services. Lean the person forward and give up to 5 firm back blows between the shoulder blades with the heel of your hand.",
+          "instruction_de": "Kann die Person nicht atmen, rufen Sie den Notruf an oder lassen Sie ihn rufen. Beugen Sie die Person nach vorn und geben Sie bis zu 5 kräftige Schläge zwischen die Schulterblätter mit dem Handballen.",
+          "options": [
+            {
+              "text_tr": "Cisim çıktı",
+              "text_en": "Object expelled",
+              "text_de": "Fremdkörper draußen",
+              "nextStep": 3
+            },
+            {
+              "text_tr": "Hâlâ boğuluyor",
+              "text_en": "Still choking",
+              "text_de": "Verlegung besteht weiter",
+              "nextStep": 4
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Normal nefes aldığını kontrol edin. Cisim çıksa bile bir sağlık değerlendirmesi yaptırın.",
+          "instruction_en": "Check that the person is breathing normally. Even if the object came out, get a medical check.",
+          "instruction_de": "Prüfen Sie, ob die Person normal atmet. Auch wenn der Fremdkörper heraus ist, lassen Sie sie ärztlich untersuchen.",
+          "options": []
+        },
+        {
+          "id": 4,
+          "instruction_tr": "En fazla 5 karın itme uygulayın: arkada durun, yumruğu göbeğin hemen üstüne koyun ve içeri-yukarı doğru sertçe çekin. 5 sırt vuruşu ile 5 karın itmeyi dönüşümlü sürdürün. Kişi tepkisiz kalırsa yatırın ve kalp masajına başlayın. 1 yaş altı bebeklerde karın itme yapmayın; 5 sırt vuruşu ile iki parmakla 5 göğüs itme uygulayın. Hamile veya çok iri kişilerde karın yerine göğüs itme kullanın.",
+          "instruction_en": "Give up to 5 abdominal thrusts: stand behind, place a fist just above the navel and pull sharply inwards and upwards. Alternate 5 back blows with 5 abdominal thrusts. If the person becomes unresponsive, lay them down and start CPR. For infants under 1 year never use abdominal thrusts; give 5 back blows and 5 chest thrusts with two fingers. For pregnant or very large people use chest thrusts instead.",
+          "instruction_de": "Geben Sie bis zu 5 Oberbauchkompressionen: stellen Sie sich dahinter, setzen Sie eine Faust knapp über den Nabel und ziehen Sie kräftig nach innen und oben. Wechseln Sie 5 Rückenschläge und 5 Oberbauchkompressionen ab. Wird die Person reaktionslos, legen Sie sie hin und beginnen Sie mit der Herzdruckmassage. Bei Säuglingen unter 1 Jahr nie Oberbauchkompressionen; geben Sie 5 Rückenschläge und 5 Brustkompressionen mit zwei Fingern. Bei Schwangeren oder sehr kräftigen Personen Brustkompressionen statt Bauch.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "shock",
+      "title_tr": "Şok",
+      "title_en": "Shock",
+      "title_de": "Schock",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Belirtiler: soluk, soğuk, nemli cilt; hızlı ve zayıf nabız; hızlı nefes; baş dönmesi veya kafa karışıklığı; halsizlik. Hemen acil yardımı arayın.",
+          "instruction_en": "Signs: pale, cold, clammy skin; fast, weak pulse; fast breathing; dizziness or confusion; weakness. Call emergency services now.",
+          "instruction_de": "Anzeichen: blasse, kalte, feuchte Haut; schneller, schwacher Puls; schnelle Atmung; Schwindel oder Verwirrtheit; Schwäche. Rufen Sie sofort den Notruf an.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 1
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Nedeni tedavi edin, örneğin kanamayı durdurun. Kişiyi yatırın. Bacak, baş, göğüs veya omurga yaralanması yoksa bacakları yaklaşık 30 cm kaldırın. Battaniye ile sıcak tutun.",
+          "instruction_en": "Treat the cause, for example control bleeding. Lay the person down. If there is no injury to the legs, head, chest or spine, raise the legs about 30 cm. Keep the person warm with a blanket.",
+          "instruction_de": "Behandeln Sie die Ursache, zum Beispiel eine Blutung stillen. Legen Sie die Person hin. Gibt es keine Verletzung an Beinen, Kopf, Brust oder Wirbelsäule, lagern Sie die Beine etwa 30 cm hoch. Halten Sie die Person mit einer Decke warm.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Yiyecek veya içecek vermeyin. Sıkı giysileri gevşetin. Kişiyi sakinleştirin ve yardım gelene kadar her dakika nefesini kontrol edin. Nefes durursa kalp masajına hazır olun.",
+          "instruction_en": "Do not give food or drink. Loosen tight clothing. Reassure the person and check breathing every minute until help arrives. Be ready to start CPR if breathing stops.",
+          "instruction_de": "Geben Sie nichts zu essen oder zu trinken. Lockern Sie enge Kleidung. Beruhigen Sie die Person und prüfen Sie jede Minute die Atmung, bis Hilfe eintrifft. Seien Sie bereit zur Herzdruckmassage, falls die Atmung aussetzt.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "poison",
+      "title_tr": "Zehirlenme",
+      "title_en": "Poisoning",
+      "title_de": "Vergiftung",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Ortamın güvenli olduğundan emin olun, dumandan veya gazdan uzaklaşın. Kişiyi kusturmayın. Kişi uyanık ve nefes alıyor mu?",
+          "instruction_en": "Make sure the area is safe and move away from fumes. Do not make the person vomit. Is the person awake and breathing?",
+          "instruction_de": "Stellen Sie sicher, dass die Umgebung sicher ist, und entfernen Sie sich von Dämpfen. Lassen Sie die Person nicht erbrechen. Ist die Person wach und atmet sie?",
+          "options": [
+            {
+              "text_tr": "Bilinci açık",
+              "text_en": "Conscious",
+              "text_de": "Bei Bewusstsein",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Bilinçsiz",
+              "text_en": "Unconscious",
+              "text_de": "Bewusstlos",
+              "nextStep": 3
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Zehir danışma merkezini veya acil yardımı arayın (112 / 911) ve ne olduğunu, ne kadar ve ne zaman alındığını söyleyin. Ambalajı veya fotoğrafını saklayın. Cilde veya göze bulaştıysa bol suyla 15–20 dakika yıkayın.",
+          "instruction_en": "Call a poison control centre or emergency services (112 / 911) and say what, how much and when. Keep the container or a photo of it. If skin or eyes are contaminated, rinse with plenty of water for 15–20 minutes.",
+          "instruction_de": "Rufen Sie die Giftnotrufzentrale oder den Notruf (112 / 911) an und nennen Sie, was, wie viel und wann. Bewahren Sie die Verpackung oder ein Foto auf. Bei Haut- oder Augenkontakt spülen Sie 15–20 Minuten mit reichlich Wasser.",
+          "options": [
+            {
+              "text_tr": "İleri",
+              "text_en": "Next",
+              "text_de": "Weiter",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Zehir danışma merkezi söylemedikçe kişiyi kusturmayın; yiyecek, içecek, süt veya aktif kömür vermeyin. Oturur veya yan yatar halde tutun ve yakından izleyin. Uykulu hale gelirse veya nefesi durursa bilinçsiz kişi adımlarına geçin.",
+          "instruction_en": "Do not make the person vomit and do not give food, drink, milk or charcoal unless the poison centre tells you to. Keep the person sitting up or on their side and watch closely. If they become drowsy or stop breathing, follow the unconscious steps.",
+          "instruction_de": "Lassen Sie die Person nicht erbrechen und geben Sie weder Essen, Getränke, Milch noch Kohle, außer die Giftnotrufzentrale sagt es. Halten Sie die Person aufrecht sitzend oder in Seitenlage und beobachten Sie sie genau. Wird sie schläfrig oder atmet nicht mehr, folgen Sie den Schritten für Bewusstlose.",
+          "options": []
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Hemen acil yardımı arayın. Nefesi kontrol edin; normal değilse kalp masajına başlayın. Zehir ağız çevresindeyse ağızdan ağıza solunum yapmayın. Nefes alıyorsa iyileşme pozisyonuna alın ve izlemeyi sürdürün.",
+          "instruction_en": "Call emergency services right away. Check breathing; if it is not normal start CPR. If poison is around the mouth, do not give mouth-to-mouth breaths. If the person is breathing, place them in the recovery position and keep watching.",
+          "instruction_de": "Rufen Sie sofort den Notruf an. Prüfen Sie die Atmung; ist sie nicht normal, beginnen Sie mit der Herzdruckmassage. Ist Gift am Mund, geben Sie keine Mund-zu-Mund-Beatmung. Atmet die Person, bringen Sie sie in die stabile Seitenlage und beobachten Sie weiter.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "heart",
+      "title_tr": "Kalp Krizi",
+      "title_en": "Heart Attack",
+      "title_de": "Herzinfarkt",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Belirtiler: göğüste baskı, sıkışma veya ağrı; kola, çeneye, boyuna veya sırta yayılabilir; nefes darlığı, terleme, bulantı, bayılacak gibi olma. Kadınlarda ve yaşlılarda belirtiler daha hafif veya farklı olabilir. Hemen acil yardımı arayın (112 / 911). Kişiyi rahat bir pozisyonda oturtun, sıkı giysileri gevşetin.",
+          "instruction_en": "Signs: pressure, tightness or pain in the chest that may spread to the arm, jaw, neck or back; breathlessness, sweating, nausea, feeling faint. Women and older adults may have milder or different signs. Call emergency services (112 / 911) immediately. Sit the person in a comfortable position and loosen tight clothing.",
+          "instruction_de": "Anzeichen: Druck, Enge oder Schmerz in der Brust, der in Arm, Kiefer, Hals oder Rücken ausstrahlen kann; Atemnot, Schwitzen, Übelkeit, Schwächegefühl. Bei Frauen und älteren Menschen können die Zeichen milder oder anders sein. Rufen Sie sofort den Notruf (112 / 911) an. Setzen Sie die Person bequem hin und lockern Sie enge Kleidung.",
+          "options": [
+            {
+              "text_tr": "Uyanık ve nefes alıyor",
+              "text_en": "Awake and breathing",
+              "text_de": "Wach und atmet",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Yığıldı, normal nefes yok",
+              "text_en": "Collapsed, not breathing normally",
+              "text_de": "Zusammengebrochen, keine normale Atmung",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Yanında kalın ve dinlendirin. Yürümesine veya araba kullanmasına izin vermeyin. Kişi yetişkinse, aspirin alerjisi yoksa ve acil çağrı görevlisi uygun görürse bir adet 300 mg aspirini yavaşça çiğneyebilir. Çocuğa aspirin vermeyin. Yığılırsa kalp masajına başlayın.",
+          "instruction_en": "Stay with the person and keep them resting. Do not let them walk or drive. If the person is an adult, not allergic to aspirin, and the emergency dispatcher agrees, they may slowly chew one 300 mg aspirin. Never give aspirin to a child. If they collapse, start CPR.",
+          "instruction_de": "Bleiben Sie bei der Person und lassen Sie sie ruhen. Lassen Sie sie nicht gehen oder fahren. Ist die Person erwachsen, nicht allergisch gegen Aspirin und stimmt die Leitstelle zu, darf sie eine Tablette zu 300 mg langsam kauen. Geben Sie Kindern nie Aspirin. Bricht die Person zusammen, beginnen Sie mit der Herzdruckmassage.",
+          "options": []
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Hemen kalp masajına başlayın. Birini otomatik defibrilatör (AED) getirmesi için gönderin. Göğsün ortasına sert ve hızlı bastırın, yaklaşık 5–6 cm derinlik, dakikada 100–120. AED gelince açın ve sesli talimatları izleyin. Sağlık ekibi devralana kadar durmayın.",
+          "instruction_en": "Start CPR now. Send someone to fetch an AED. Push hard and fast in the centre of the chest, about 5–6 cm deep, 100–120 per minute. When the AED arrives, switch it on and follow its voice prompts. Do not stop until professionals take over.",
+          "instruction_de": "Beginnen Sie sofort mit der Herzdruckmassage. Schicken Sie jemanden, einen AED zu holen. Drücken Sie fest und schnell in der Brustmitte, etwa 5–6 cm tief, 100–120 pro Minute. Sobald der AED da ist, schalten Sie ihn ein und folgen Sie den Sprachanweisungen. Hören Sie nicht auf, bis der Rettungsdienst übernimmt.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "stroke",
+      "title_tr": "İnme (Felç)",
+      "title_en": "Stroke",
+      "title_de": "Schlaganfall",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Hızlı test. Yüz: gülümsemesini isteyin, bir taraf düşüyor mu? Kollar: iki kolu kaldırmasını isteyin, biri aşağı kayıyor mu? Konuşma: bir cümleyi tekrarlamasını isteyin, konuşma bozuk mu? Zaman: bunlardan biri varsa hemen acil yardımı arayın.",
+          "instruction_en": "FAST check. Face: ask the person to smile, does one side droop? Arms: ask them to raise both arms, does one drift down? Speech: ask them to repeat a sentence, is it slurred or strange? Time: if any sign is present, call emergency services immediately.",
+          "instruction_de": "FAST-Test. Gesicht: Bitten Sie die Person zu lächeln, hängt eine Seite? Arme: Bitten Sie sie, beide Arme zu heben, sinkt einer ab? Sprache: Bitten Sie sie, einen Satz nachzusprechen, ist die Sprache verwaschen oder seltsam? Zeit: Ist ein Zeichen vorhanden, rufen Sie sofort den Notruf an.",
+          "options": [
+            {
+              "text_tr": "Bir veya daha fazla belirti var",
+              "text_en": "One or more signs present",
+              "text_de": "Ein oder mehrere Zeichen vorhanden",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Belirti yok",
+              "text_en": "No signs",
+              "text_de": "Keine Zeichen",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Acil yardımı arayın (112 / 911) ve “olası inme” deyin. Belirtilerin başladığı saati veya kişinin en son iyi görüldüğü saati not edin. Kişiyi güvende, baş ve omuzları hafif yüksekte oturtun veya yatırın. Aspirin dahil hiçbir yiyecek, içecek veya ilaç vermeyin.",
+          "instruction_en": "Call emergency services (112 / 911) and say “suspected stroke”. Note the time symptoms started or when the person was last seen well. Keep them safe, sitting or lying with head and shoulders slightly raised. Do not give food, drink or any medicine, including aspirin.",
+          "instruction_de": "Rufen Sie den Notruf (112 / 911) an und sagen Sie „Verdacht auf Schlaganfall“. Notieren Sie, wann die Beschwerden begannen oder wann die Person zuletzt gesund gesehen wurde. Lagern Sie sie sicher, sitzend oder liegend mit leicht erhöhtem Kopf und Schultern. Geben Sie nichts zu essen, zu trinken und keine Medikamente, auch kein Aspirin.",
+          "options": [
+            {
+              "text_tr": "Tepkisiz kaldı",
+              "text_en": "Becomes unresponsive",
+              "text_de": "Wird reaktionslos",
+              "nextStep": 3
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Belirtiler gelip geçse bile ani başladıysa acil tıbbi değerlendirme gerekir. Yine de acil yardımı veya bir doktoru arayın. Ani şiddetli baş ağrısı, görme kaybı veya şaşkınlık varsa acil yardımı arayın.",
+          "instruction_en": "Symptoms that come and go still need urgent medical care if they started suddenly. Call emergency services or a doctor anyway. If there is a sudden severe headache, loss of vision or confusion, call emergency services.",
+          "instruction_de": "Beschwerden, die kommen und gehen, brauchen bei plötzlichem Beginn trotzdem dringend ärztliche Hilfe. Rufen Sie trotzdem den Notruf oder einen Arzt. Bei plötzlichen starken Kopfschmerzen, Sehverlust oder Verwirrtheit rufen Sie den Notruf an.",
+          "options": []
+        },
+        {
+          "id": 3,
+          "instruction_tr": "Nefesi kontrol edin. Normal nefes alıyorsa iyileşme pozisyonuna alın ve izleyin. Nefes yoksa veya sadece hırıltı varsa kalp masajına başlayın.",
+          "instruction_en": "Check breathing. If breathing normally, place the person in the recovery position and keep watching. If not breathing or only gasping, start CPR.",
+          "instruction_de": "Prüfen Sie die Atmung. Atmet die Person normal, bringen Sie sie in die stabile Seitenlage und beobachten Sie weiter. Bei fehlender oder schnappender Atmung beginnen Sie mit der Herzdruckmassage.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "seizure",
+      "title_tr": "Nöbet (Havale)",
+      "title_en": "Seizure",
+      "title_de": "Krampfanfall",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Sakin kalın ve nöbetin başlama saatini not edin. Çevredeki sert cisimleri uzaklaştırın. Kişiyi tutmayın. Ağzına hiçbir şey koymayın. Başının altına yumuşak bir şey koyun.",
+          "instruction_en": "Stay calm and note the time the seizure started. Move hard objects away. Do not hold the person down. Do not put anything in the mouth. Place something soft under the head.",
+          "instruction_de": "Bleiben Sie ruhig und notieren Sie, wann der Anfall begann. Entfernen Sie harte Gegenstände. Halten Sie die Person nicht fest. Legen Sie nichts in den Mund. Legen Sie etwas Weiches unter den Kopf.",
+          "options": [
+            {
+              "text_tr": "Nöbet durdu",
+              "text_en": "Seizure stops",
+              "text_de": "Anfall endet",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "5 dakikadan uzun sürüyor veya tekrarlıyor",
+              "text_en": "Lasts over 5 minutes or repeats",
+              "text_de": "Dauert über 5 Minuten oder wiederholt sich",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Hareketler durunca nefesi kontrol edin ve iyileşme pozisyonuna alın. Tamamen kendine gelene kadar yanında kalın; kafası karışık olabilir. İlk nöbetse, yaralanma varsa, kişi hamileyse veya diyabetliyse ya da nefes almakta zorlanıyorsa acil yardımı arayın.",
+          "instruction_en": "Once the movements stop, check breathing and place the person in the recovery position. Stay until fully alert; they may be confused. Call emergency services if it was their first seizure, they are injured, pregnant or diabetic, or have trouble breathing.",
+          "instruction_de": "Wenn die Bewegungen aufhören, prüfen Sie die Atmung und bringen Sie die Person in die stabile Seitenlage. Bleiben Sie, bis sie wieder voll wach ist; sie kann verwirrt sein. Rufen Sie den Notruf, wenn es der erste Anfall war, die Person verletzt, schwanger oder zuckerkrank ist oder schlecht atmet.",
+          "options": []
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Hemen acil yardımı arayın (112 / 911). Kişiyi korumaya devam edin. Sarsıntılar durunca nefesi kontrol edin; normal değilse kalp masajına başlayın.",
+          "instruction_en": "Call emergency services (112 / 911) now. Keep protecting the person. When the jerking stops, check breathing; if it is not normal start CPR.",
+          "instruction_de": "Rufen Sie sofort den Notruf (112 / 911) an. Schützen Sie die Person weiter. Wenn das Zucken aufhört, prüfen Sie die Atmung; ist sie nicht normal, beginnen Sie mit der Herzdruckmassage.",
+          "options": []
+        }
+      ]
+    },
+    {
+      "id": "allergy",
+      "title_tr": "Ağır Alerji",
+      "title_en": "Severe Allergic Reaction",
+      "title_de": "Schwere allergische Reaktion",
+      "initialStep": 0,
+      "steps": [
+        {
+          "id": 0,
+          "instruction_tr": "Belirtiler: dudak, yüz veya boğazda şişme; kurdeşen; hırıltılı veya zor nefes; baş dönmesi. Genelde arı sokması, yiyecek veya ilaçtan sonra olur. Kişide adrenalin otoenjektörü (kalem) var mı?",
+          "instruction_en": "Signs: swelling of lips, face or throat; hives; wheezing or difficulty breathing; dizziness. Often after a sting, food or medicine. Does the person have an adrenaline auto-injector?",
+          "instruction_de": "Anzeichen: Schwellung von Lippen, Gesicht oder Hals; Nesselsucht; pfeifende oder erschwerte Atmung; Schwindel. Oft nach Insektenstich, Nahrung oder Medikament. Hat die Person einen Adrenalin-Autoinjektor?",
+          "options": [
+            {
+              "text_tr": "Evet",
+              "text_en": "Yes",
+              "text_de": "Ja",
+              "nextStep": 1
+            },
+            {
+              "text_tr": "Hayır",
+              "text_en": "No",
+              "text_de": "Nein",
+              "nextStep": 2
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "instruction_tr": "Kalemi hemen uyluğun dış orta kısmına, gerekirse giysi üzerinden, cihazın talimatına göre uygulayın. Acil yardımı arayın (112 / 911). Kişiyi bacakları yukarıda yatırın; nefes almak zorsa oturtun. Düzelme olmazsa ve ikinci kalem varsa 5 dakika sonra ikinci doz uygulanabilir. Düzelse bile hastaneye gitmek gerekir.",
+          "instruction_en": "Use the auto-injector at once on the outer middle thigh, through clothing if needed, following the device instructions. Call emergency services (112 / 911). Lay the person down with legs raised, or sitting up if breathing is hard. If there is no improvement and a second injector is available, a second dose may be given after 5 minutes. Even if they improve, they must go to hospital.",
+          "instruction_de": "Wenden Sie den Autoinjektor sofort an der Außenseite des mittleren Oberschenkels an, wenn nötig durch die Kleidung, gemäß Geräteanleitung. Rufen Sie den Notruf (112 / 911) an. Lagern Sie die Person mit erhobenen Beinen, bei Atemnot sitzend. Ohne Besserung kann nach 5 Minuten eine zweite Dosis gegeben werden, wenn ein zweiter Injektor da ist. Auch bei Besserung muss die Person ins Krankenhaus.",
+          "options": []
+        },
+        {
+          "id": 2,
+          "instruction_tr": "Hemen acil yardımı arayın. Kişiyi bacakları yukarıda yatırın; nefes almak zorsa oturtun. Ayağa kalkmasına veya yürümesine izin vermeyin. Yiyecek veya içecek vermeyin. Kalp masajına hazır olun.",
+          "instruction_en": "Call emergency services immediately. Lay the person down with legs raised, or sitting up if breathing is hard. Do not let them stand or walk. Do not give food or drink. Be ready to start CPR.",
+          "instruction_de": "Rufen Sie sofort den Notruf an. Lagern Sie die Person mit erhobenen Beinen, bei Atemnot sitzend. Lassen Sie sie nicht aufstehen oder gehen. Geben Sie nichts zu essen oder zu trinken. Seien Sie bereit zur Herzdruckmassage.",
+          "options": []
+        }
+      ]
+    }
+  ]
+}

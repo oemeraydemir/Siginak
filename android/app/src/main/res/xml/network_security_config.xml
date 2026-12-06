@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Online radyo stream'leri HTTP kullanabilir; diğer tüm trafik HTTPS zorunlu -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system"/>
+        </trust-anchors>
+    </base-config>
+    <!-- Bazı radyo stream'leri HTTP üzerinden yayın yapıyor -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">stream.zeno.fm</domain>
+        <domain includeSubdomains="true">ice1.somafm.com</domain>
+        <domain includeSubdomains="true">ice2.somafm.com</domain>
+        <domain includeSubdomains="true">ice4.somafm.com</domain>
+        <domain includeSubdomains="true">ice6.somafm.com</domain>
+    </domain-config>
+</network-security-config>
